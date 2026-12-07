@@ -75,6 +75,12 @@ A second, very different game built on the same engine in parallel: a stealth ga
 | ![Projected shadow](images/umbra/projected-shadow.jpg)<br><sub>Projected shadow</sub> | ![Seal recovered](images/umbra/seal-recovered.jpg)<br><sub>Seal recovered</sub> |
 | ![Stolen seal](images/umbra/stolen-seal.jpg)<br><sub>Stolen seal</sub> | ![Substance fusion](images/umbra/substance-fusion.jpg)<br><sub>Substance fusion</sub> |
 | ![Warp](images/umbra/warp.jpg)<br><sub>Warp</sub> | ![West gate](images/umbra/west-gate.jpg)<br><sub>West gate</sub> |
+| ![Ninja gameplay](images/umbra/ninja-gameplay.jpg)<br><sub>The new ninja in play</sub> | ![Ninja turnaround](images/umbra/ninja-turnaround.jpg)<br><sub>Ninja turnaround</sub> |
+| ![Shadow ink trail](images/umbra/shadow-ink-trail.jpg)<br><sub>The projected shadow leaves an ink trail</sub> | ![Carried lantern pull](images/umbra/carried-lantern-pull.jpg)<br><sub>Pulling a guard into the dark</sub> |
+| ![Paper Lantern Compound](images/umbra/paper-lantern-compound.jpg)<br><sub>A second level: the Paper Lantern Compound</sub> | ![Compound finisher](images/umbra/compound-finisher.jpg)<br><sub>Timed finisher</sub> |
+| ![Compound layout](images/umbra/compound-layout.jpg)<br><sub>Layout of the compound</sub> | |
+
+Clip: [the ninja and the shadow, 7 s](videos/umbra-ninja-shadow-gameplay.mp4).
 
 ## What the studio can do
 
@@ -287,6 +293,13 @@ Road, bridge, viaduct and tunnel building inside the editor.
 | ![Viaduct](images/roads/viaduct-piers.jpg) | ![Viaduct lamps](images/roads/viaduct-lamps.jpg) |
 | ![Tunnel portal](images/roads/tunnel-portal.jpg) | ![Inside the tunnel](images/roads/tunnel-inside.jpg) |
 | ![Tunnel lights](images/roads/tunnel-lights.jpg) | ![Pier bearings](images/roads/pier-bearings.jpg) |
+
+Roads come in families: dozens of cross-sections (streets, avenues, one-way, bike, transit and more), each drawn from its own profile, and junctions where different families meet.
+
+| | |
+|---|---|
+| ![Road families](images/roads/road-families-overview.jpg)<br><sub>A row of road families</sub> | ![Road families, close](images/roads/road-families-large.jpg)<br><sub>Closer</sub> |
+| ![Mixed junction](images/roads/mixed-junction.jpg)<br><sub>Different families meeting at a junction</sub> | |
 
 ### Ground that is made, not drawn
 
