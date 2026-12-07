@@ -6,7 +6,7 @@ Everything below was made inside the engine. This repository holds **only pictur
 
 ## At a glance
 
-- **One studio, every discipline:** scene editor, 3D modeler, rigging and animation, materials and looks, effects, user-interface builder, world (sky, sea, ground, physics), audio cues, navigation, automated playtesting, video recording of gameplay, generated ground and levels, and a library of sound effects made in code.
+- **One studio, every discipline:** scene editor, 3D modeler, rigging and animation, materials and looks, effects, user-interface builder, world (sky, sea, ground, physics), audio cues, navigation, automated playtesting, video recording of gameplay, controller and touch input, generated ground and levels, and a library of sound effects made in code.
 - **Built for human + AI collaboration:** everything a person can do with the mouse, an agent can do by command, and the engine can show the agent what it built so it can check and correct it.
 - **Made by playing games on it:** each feature came from a real game that needed it, then went into the engine so the next game gets it for free.
 - **Tested:** 180 automated test files, plus recorded evidence (screenshots and clips) for visible features.
@@ -80,7 +80,13 @@ A second, very different game built on the same engine in parallel: a stealth ga
 | ![Paper Lantern Compound](images/umbra/paper-lantern-compound.jpg)<br><sub>A second level: the Paper Lantern Compound</sub> | ![Compound finisher](images/umbra/compound-finisher.jpg)<br><sub>Timed finisher</sub> |
 | ![Compound layout](images/umbra/compound-layout.jpg)<br><sub>Layout of the compound</sub> | |
 
-Clip: [the ninja and the shadow, 7 s](videos/umbra-ninja-shadow-gameplay.mp4).
+| ![The hood, flat and smoothed](images/umbra/hood-smoothing.jpg)<br><sub>The ninja's hood: the base mesh, and the same mesh with smooth shading and one live subdivision level</sub> | |
+
+All eight of the game's mechanics, played through the studio:
+
+![Movement, projection, concealment, warp, pull, lantern, pressure plates and the timed finisher](images/umbra/mechanics-contact-sheet.jpg)
+
+Clips: [the ninja and the shadow, 7 s](videos/umbra-ninja-shadow-gameplay.mp4) · [pulling a guard into the dark, 7 s](videos/umbra-lantern-depot-pull.mp4).
 
 ## What the studio can do
 
@@ -352,6 +358,21 @@ The engine ships with 274 sound effects (interface clicks, pickups, hits, explos
 | |
 |---|
 | ![Waveforms of 24 of the library's sounds, in six families](images/sound/sound-library-waveforms.jpg)<br><sub>24 of the 274 sounds, drawn from what the engine actually makes</sub> |
+
+### Controller and touch input
+
+A reusable input layer that any project can switch on. It merges the keyboard with a standard game controller (left stick or d-pad to move, right stick to aim, face buttons for actions, soft deadzone and stick curve) and with touch taps, tells the game which device was used last so button prompts can follow, and lets the menus be driven by stick or d-pad too. A matching touch widget draws a thumb stick and action buttons, with the stick and several buttons usable at the same time. UMBRA uses it: the prompt bar at the bottom shows controller buttons when a pad is in use.
+
+| | |
+|---|---|
+| ![Controller: projecting a shadow, with controller prompts](images/input/controller-projection.jpg)<br><sub>A controller in use: the prompts change to its buttons</sub> | ![Controller: a guard pulled into shadow](images/input/controller-pull.jpg)<br><sub>A guard pulled into the dark with the controller</sub> |
+
+| | | |
+|---|---|---|
+| ![Touch controls, landscape phone](images/input/touch-landscape.jpg)<br><sub>Touch, landscape</sub> | ![Touch: pulling a guard](images/input/touch-pull.jpg)<br><sub>Touch, mid-action</sub> | ![Touch controls, portrait phone](images/input/touch-portrait.jpg)<br><sub>Touch, portrait</sub> |
+| ![The exported game on a portrait screen](images/input/touch-portrait-depot.jpg)<br><sub>The exported game, portrait</sub> | | |
+
+These were driven with simulated controller readings and touch events; a real controller and a real phone are still to try.
 
 ### Recording gameplay
 
