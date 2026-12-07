@@ -1,12 +1,49 @@
-# INKD Engine: screenshots and clips
+# INKD Engine: a showcase
 
-Pictures and short clips from **INKD**, a game engine and editor in development. This repository holds only images and videos. **The source code is not published here.**
+**INKD** is a game engine and creative studio built around one idea: *a person and an AI agent should be able to build a finished game together, in the same workspace, and check each other's work.*
 
-No license is granted for anything in this repository. All rights reserved.
+Everything below was made inside the engine. This repository holds **only pictures and short clips**. The source code is not published. No license is granted for anything here; all rights reserved.
 
-## Boombox: The Last Broadcast
+## At a glance
 
-A small game made in the engine: a walking boombox on a 50 m planet with its own gravity, waves of chasers coming over the horizon, level-up cards, and the TV King, who walks, slams, fires signal bolts, charges through buildings and broadcasts across the whole world unless a building is in the way. Clear Side A to open a harder Side B.
+- **One studio, every discipline:** scene editor, 3D modeler, rigging and animation, materials and looks, effects, user-interface builder, world (sky, sea, ground, physics), audio cues, navigation, automated playtesting, and video recording of gameplay.
+- **Built for human + AI collaboration:** everything a person can do with the mouse, an agent can do by command, and the engine can show the agent what it built so it can check and correct it.
+- **Made by playing games on it:** each feature came from a real game that needed it, then went into the engine so the next game gets it for free.
+- **Tested:** 168 automated test files, plus recorded evidence (screenshots and clips) for visible features.
+- **Several games** already run on it (see below).
+
+## Games made with the engine
+
+### Boombox Survivor
+
+A fast arena survivor: a walking boombox on a record-player stage fights waves of cassettes and speaker-bots, picks up level-up cards, and faces the TV King.
+
+
+| | |
+|---|---|
+| ![Title](images/boombox-survivor/title.jpg)<br><sub>Title</sub> | ![Swarm](images/boombox-survivor/swarm.jpg)<br><sub>Swarm</sub> |
+| ![Boss warning](images/boombox-survivor/boss-warning.jpg)<br><sub>Boss warning</sub> | ![Mid fight](images/boombox-survivor/mid-fight.jpg)<br><sub>Mid fight</sub> |
+| ![Level up cards](images/boombox-survivor/level-up-cards.jpg)<br><sub>Level up cards</sub> | ![Encore screen](images/boombox-survivor/encore-screen.jpg)<br><sub>Encore screen</sub> |
+| ![Beam attack](images/boombox-survivor/beam-attack.jpg)<br><sub>Beam attack</sub> | ![Tv king appears](images/boombox-survivor/tv-king-appears.jpg)<br><sub>Tv king appears</sub> |
+| ![Record ring](images/boombox-survivor/record-ring.jpg)<br><sub>Record ring</sub> | ![Camera in game](images/boombox-survivor/camera-in-game.jpg)<br><sub>Camera in game</sub> |
+
+### The TV King, a four-phase boss
+
+A boss with a changing fight: on-air beams, "special guests", a dome that has to be broken, reflected shots, and a dead-air finale. Built and tuned with before/after evidence at every step.
+
+
+| | |
+|---|---|
+| ![Bare king](images/tv-king/bare-king.jpg)<br><sub>Bare king</sub> | ![Boss arena fight](images/tv-king/boss-arena-fight.jpg)<br><sub>Boss arena fight</sub> |
+| ![Dome live lights](images/tv-king/dome-live-lights.jpg)<br><sub>Dome live lights</sub> | ![Dome slam impact](images/tv-king/dome-slam-impact.jpg)<br><sub>Dome slam impact</sub> |
+| ![Four phases](images/tv-king/four-phases.jpg)<br><sub>Four phases</sub> | ![King cast](images/tv-king/king-cast.jpg)<br><sub>King cast</sub> |
+| ![Phase 1 on air beam](images/tv-king/phase-1-on-air-beam.jpg)<br><sub>Phase 1 on air beam</sub> | ![Phase 2 special guests](images/tv-king/phase-2-special-guests.jpg)<br><sub>Phase 2 special guests</sub> |
+| ![Phase 3 dead air](images/tv-king/phase-3-dead-air.jpg)<br><sub>Phase 3 dead air</sub> | ![Reflect impact](images/tv-king/reflect-impact.jpg)<br><sub>Reflect impact</sub> |
+| ![Sweep warning](images/tv-king/sweep-warning.jpg)<br><sub>Sweep warning</sub> | ![Wide open](images/tv-king/wide-open.jpg)<br><sub>Wide open</sub> |
+
+### Boombox: The Last Broadcast
+
+The same hero on a small planet with its own gravity: waves of chasers over the horizon, four enemy kinds, pickups, a street world, and a King who charges through buildings. Clear Side A to open a harder Side B.
 
 | | |
 |---|---|
@@ -15,19 +52,232 @@ A small game made in the engine: a walking boombox on a 50 m planet with its own
 | ![King charge wind-up](images/planet/king-charge-wind-up.jpg) | ![King charge hit](images/planet/king-charge-hit.jpg) |
 | ![Side A clear](images/planet/side-a-clear-hud.jpg) | ![Side B cards](images/planet/side-b-cards.jpg) |
 
-Frames from the second demo (four kinds of chaser, pickups, a street world, higher camera):
+Frames from the second demo clip:
 
 ![Demo 2, frames](images/planet/demo2-frames-a.png)
 ![Demo 2, frames](images/planet/demo2-frames-b.png)
 
-### Clips
+**Clips** (a scripted bot playing, recorded frame by frame by the engine's own recorder; sound is generated from the game's events):
 
-Both clips are a scripted bot playing, not a person, and were recorded frame by frame by the engine's own recorder. The sound is generated from the game's events.
-
-- [Demo 1, 88 s](videos/boombox-last-broadcast-demo-1.mp4): the first version
+- [Demo 1, 88 s](videos/boombox-last-broadcast-demo-1.mp4): first version
 - [Demo 2, 102 s](videos/boombox-last-broadcast-demo-2.mp4): the hero runs and fights, four enemy kinds, pickups, street props
 
-## Roads and structures
+### UMBRA: BLACKOUT
+
+A second, very different game built on the same engine in parallel: a stealth game about light and shadow. Douse lanterns, project and recall a shadow double, pull guards into the dark, steal a seal and get out. It also exercises the engine's cross-system "substance" rules (heat, moisture, charge) and mission flow.
+
+
+| | |
+|---|---|
+| ![Chain armed](images/umbra/chain-armed.jpg)<br><sub>Chain armed</sub> | ![Character turnaround](images/umbra/character-turnaround.jpg)<br><sub>Character turnaround</sub> |
+| ![Courtyard finish](images/umbra/courtyard-finish.jpg)<br><sub>Courtyard finish</sub> | ![Finisher](images/umbra/finisher.jpg)<br><sub>Finisher</sub> |
+| ![Lab lit](images/umbra/lab-lit.jpg)<br><sub>Lab lit</sub> | ![Mission in editor](images/umbra/mission-in-editor.jpg)<br><sub>Mission in editor</sub> |
+| ![Projected shadow](images/umbra/projected-shadow.jpg)<br><sub>Projected shadow</sub> | ![Seal recovered](images/umbra/seal-recovered.jpg)<br><sub>Seal recovered</sub> |
+| ![Stolen seal](images/umbra/stolen-seal.jpg)<br><sub>Stolen seal</sub> | ![Substance fusion](images/umbra/substance-fusion.jpg)<br><sub>Substance fusion</sub> |
+| ![Warp](images/umbra/warp.jpg)<br><sub>Warp</sub> | ![West gate](images/umbra/west-gate.jpg)<br><sub>West gate</sub> |
+
+## What the studio can do
+
+### The studio
+
+A launcher, a game-planning board, a scene editor, and agent-friendly panels, all in one window. A built-in A/B sandbox lets a change be tested against the original before it is kept.
+
+
+| | |
+|---|---|
+| ![Animator state graph](images/studio/animator-state-graph.jpg)<br><sub>Animator state graph</sub> | ![Engine splash](images/studio/engine-splash.jpg)<br><sub>Engine splash</sub> |
+| ![Game planning board](images/studio/game-planning-board.jpg)<br><sub>Game planning board</sub> | ![Launcher front page](images/studio/launcher-front-page.jpg)<br><sub>Launcher front page</sub> |
+| ![Lighting looks](images/studio/lighting-looks.jpg)<br><sub>Lighting looks</sub> | ![Material inspector](images/studio/material-inspector.jpg)<br><sub>Material inspector</sub> |
+| ![Model workspace four views](images/studio/model-workspace-four-views.jpg)<br><sub>Model workspace four views</sub> | ![Moon and night sea](images/studio/moon-and-night-sea.jpg)<br><sub>Moon and night sea</sub> |
+| ![Moon world inspector](images/studio/moon-world-inspector.jpg)<br><sub>Moon world inspector</sub> | ![Sandbox ab compare](images/studio/sandbox-ab-compare.jpg)<br><sub>Sandbox ab compare</sub> |
+| ![Scene editor arena](images/studio/scene-editor-arena.jpg)<br><sub>Scene editor arena</sub> | ![Timeline keyframes](images/studio/timeline-keyframes.jpg)<br><sub>Timeline keyframes</sub> |
+| ![World and physics panel](images/studio/world-and-physics-panel.jpg)<br><sub>World and physics panel</sub> |  |
+
+### 3D modeling inside the engine
+
+Polygon modeling, subdivision, materials and procedural surfaces, checked from every side. Models go straight into games without leaving the studio.
+
+
+| | |
+|---|---|
+| ![Procedural materials](images/modeler/procedural-materials.jpg)<br><sub>Procedural materials</sub> | ![Rigged figure](images/modeler/rigged-figure.jpg)<br><sub>Rigged figure</sub> |
+| ![Ring primitives](images/modeler/ring-primitives.jpg)<br><sub>Ring primitives</sub> | ![Sculpt face edit](images/modeler/sculpt-face-edit.jpg)<br><sub>Sculpt face edit</sub> |
+| ![Subdivision box](images/modeler/subdivision-box.jpg)<br><sub>Subdivision box</sub> |  |
+
+### Characters, faces and animation
+
+Expression sheets, turnarounds, LED-screen faces drawn pixel by pixel, and animation sets that play on the same rig.
+
+
+| | |
+|---|---|
+| ![Animation poses](images/characters-and-faces/animation-poses.jpg)<br><sub>Animation poses</sub> | ![Expression sheet a](images/characters-and-faces/expression-sheet-a.jpg)<br><sub>Expression sheet a</sub> |
+| ![Expression sheet b](images/characters-and-faces/expression-sheet-b.jpg)<br><sub>Expression sheet b</sub> | ![Led screen faces](images/characters-and-faces/led-screen-faces.jpg)<br><sub>Led screen faces</sub> |
+| ![Pixel face painter](images/characters-and-faces/pixel-face-painter.jpg)<br><sub>Pixel face painter</sub> | ![Turnaround](images/characters-and-faces/turnaround.jpg)<br><sub>Turnaround</sub> |
+| ![Tv king turnaround](images/characters-and-faces/tv-king-turnaround.jpg)<br><sub>Tv king turnaround</sub> |  |
+
+### Gear that changes the character: shoulder pods
+
+Modular attachments with their own animation, particles and a toon look.
+
+
+| | |
+|---|---|
+| ![Animation set](images/shoulder-pods/animation-set.jpg)<br><sub>Animation set</sub> | ![Particle ghost](images/shoulder-pods/particle-ghost.jpg)<br><sub>Particle ghost</sub> |
+| ![Pod gameplay](images/shoulder-pods/pod-gameplay.jpg)<br><sub>Pod gameplay</sub> | ![Pod turnaround](images/shoulder-pods/pod-turnaround.jpg)<br><sub>Pod turnaround</sub> |
+| ![Pod variants](images/shoulder-pods/pod-variants.jpg)<br><sub>Pod variants</sub> | ![Pods in arena](images/shoulder-pods/pods-in-arena.jpg)<br><sub>Pods in arena</sub> |
+| ![Toon views](images/shoulder-pods/toon-views.jpg)<br><sub>Toon views</sub> |  |
+
+### Materials, looks and texture layers
+
+Reflective tape, see-through walls, LED panels, rust, painted metal, and layered textures that live on the model.
+
+
+| | |
+|---|---|
+| ![Led panels and segments](images/looks/led-panels-and-segments.jpg)<br><sub>Led panels and segments</sub> | ![Look lab](images/looks/look-lab.jpg)<br><sub>Look lab</sub> |
+| ![Reflective and see through](images/looks/reflective-and-see-through.jpg)<br><sub>Reflective and see through</sub> | ![Surface looks](images/looks/surface-looks.jpg)<br><sub>Surface looks</sub> |
+
+| | |
+|---|---|
+| ![Boombox textured](images/texture-layers/boombox-textured.jpg)<br><sub>Boombox textured</sub> | ![Face panel](images/texture-layers/face-panel.jpg)<br><sub>Face panel</sub> |
+| ![Mixed materials](images/texture-layers/mixed-materials.jpg)<br><sub>Mixed materials</sub> | ![Painted metal](images/texture-layers/painted-metal.jpg)<br><sub>Painted metal</sub> |
+| ![Rust](images/texture-layers/rust.jpg)<br><sub>Rust</sub> |  |
+
+### Effects and elemental abilities
+
+Ice, fire, lightning, frost, and beat-driven waves, built as reusable casts any game can use.
+
+
+| | |
+|---|---|
+| ![Beat wave](images/elements/beat-wave.jpg)<br><sub>Beat wave</sub> | ![Element bar](images/elements/element-bar.jpg)<br><sub>Element bar</sub> |
+| ![Fire](images/elements/fire.jpg)<br><sub>Fire</sub> | ![Frost nova](images/elements/frost-nova.jpg)<br><sub>Frost nova</sub> |
+| ![Ice lance](images/elements/ice-lance.jpg)<br><sub>Ice lance</sub> | ![Lightning](images/elements/lightning.jpg)<br><sub>Lightning</sub> |
+
+### Painting in 3D space
+
+Draw crystals, lightning, growth, auroras, neon and drips directly onto the world.
+
+
+| | |
+|---|---|
+| ![Aurora](images/geometry-paint/aurora.jpg)<br><sub>Aurora</sub> | ![Crystal trail](images/geometry-paint/crystal-trail.jpg)<br><sub>Crystal trail</sub> |
+| ![Drip line](images/geometry-paint/drip-line.jpg)<br><sub>Drip line</sub> | ![Growth trail](images/geometry-paint/growth-trail.jpg)<br><sub>Growth trail</sub> |
+| ![Lightning bolt](images/geometry-paint/lightning-bolt.jpg)<br><sub>Lightning bolt</sub> | ![Neon heart](images/geometry-paint/neon-heart.jpg)<br><sub>Neon heart</sub> |
+
+### Strands, fur and grass
+
+Fields of grass that part around a ball, fur that moves, and the same system on limbs.
+
+
+| | |
+|---|---|
+| ![Fur and grass scene](images/strands-and-fur/fur-and-grass-scene.jpg)<br><sub>Fur and grass scene</sub> | ![Fur ball](images/strands-and-fur/fur-ball.jpg)<br><sub>Fur ball</sub> |
+| ![Fur on limbs](images/strands-and-fur/fur-on-limbs.jpg)<br><sub>Fur on limbs</sub> | ![Grass field](images/strands-and-fur/grass-field.jpg)<br><sub>Grass field</sub> |
+| ![Grass parting](images/strands-and-fur/grass-parting.jpg)<br><sub>Grass parting</sub> |  |
+
+### Water, sky and ground
+
+Oceans and sunsets, floating objects with foam and splashes, cartoon shores, snow and sand that keep footprints, and sand, water and snow that pour.
+
+
+| | |
+|---|---|
+| ![Floating objects](images/water-and-sky/floating-objects.jpg)<br><sub>Floating objects</sub> | ![Island in ocean](images/water-and-sky/island-in-ocean.jpg)<br><sub>Island in ocean</sub> |
+| ![Rubber ducks](images/water-and-sky/rubber-ducks.jpg)<br><sub>Rubber ducks</sub> | ![Splash and foam](images/water-and-sky/splash-and-foam.jpg)<br><sub>Splash and foam</sub> |
+| ![Stylised sea a](images/water-and-sky/stylised-sea-a.jpg)<br><sub>Stylised sea a</sub> | ![Stylised sea b](images/water-and-sky/stylised-sea-b.jpg)<br><sub>Stylised sea b</sub> |
+| ![Sunset sea](images/water-and-sky/sunset-sea.jpg)<br><sub>Sunset sea</sub> |  |
+
+| | |
+|---|---|
+| ![Shore contours](images/cartoon-water/shore-contours.jpg)<br><sub>Shore contours</sub> | ![Shore top down](images/cartoon-water/shore-top-down.jpg)<br><sub>Shore top down</sub> |
+
+| | |
+|---|---|
+| ![Snow footprints](images/soft-ground/snow-footprints.jpg)<br><sub>Snow footprints</sub> | ![Snow trail](images/soft-ground/snow-trail.jpg)<br><sub>Snow trail</sub> |
+
+| | |
+|---|---|
+| ![Pour views](images/pour/pour-views.jpg)<br><sub>Pour views</sub> | ![Sand pile](images/pour/sand-pile.jpg)<br><sub>Sand pile</sub> |
+| ![Sand water snow](images/pour/sand-water-snow.jpg)<br><sub>Sand water snow</sub> |  |
+
+### Hands
+
+A posable glove with a full set of grips, usable by any character.
+
+
+| | |
+|---|---|
+| ![Glove turnaround](images/hands/glove-turnaround.jpg)<br><sub>Glove turnaround</sub> | ![Glove views](images/hands/glove-views.jpg)<br><sub>Glove views</sub> |
+| ![Grab and fist](images/hands/grab-and-fist.jpg)<br><sub>Grab and fist</sub> | ![Hand poses](images/hands/hand-poses.jpg)<br><sub>Hand poses</sub> |
+
+### Live nodes: things that behave on their own
+
+Walking creatures, drawn pencils and hearts, fireballs, voxel creatures: placed in a scene like any object, alive when it plays.
+
+
+| | |
+|---|---|
+| ![Creature editor](images/live-nodes/creature-editor.jpg)<br><sub>Creature editor</sub> | ![Live lab play](images/live-nodes/live-lab-play.jpg)<br><sub>Live lab play</sub> |
+| ![Live lab showcase](images/live-nodes/live-lab-showcase.jpg)<br><sub>Live lab showcase</sub> | ![Spider creatures](images/live-nodes/spider-creatures.jpg)<br><sub>Spider creatures</sub> |
+
+### Game interface
+
+A UI editor for menus, cards and heads-up displays, with live play preview.
+
+
+| | |
+|---|---|
+| ![Level cards](images/game-ui/level-cards.jpg)<br><sub>Level cards</sub> | ![Ui editor layers](images/game-ui/ui-editor-layers.jpg)<br><sub>Ui editor layers</sub> |
+| ![Ui editor play](images/game-ui/ui-editor-play.jpg)<br><sub>Ui editor play</sub> |  |
+
+### Breaking things
+
+Walls that crack and break, debris that stays in the world, and shattering armour.
+
+
+| | |
+|---|---|
+| ![Armour shatter](images/destruction/armour-shatter.jpg)<br><sub>Armour shatter</sub> | ![Debris on off](images/destruction/debris-on-off.jpg)<br><sub>Debris on off</sub> |
+| ![Debris pile](images/destruction/debris-pile.jpg)<br><sub>Debris pile</sub> | ![Shards in arena](images/destruction/shards-in-arena.jpg)<br><sub>Shards in arena</sub> |
+| ![Wall break steps](images/destruction/wall-break-steps.jpg)<br><sub>Wall break steps</sub> |  |
+
+### Navigation, mechanics and automatic playtesting
+
+Walkable-space maps, patrolling, paths that update when a wall breaks, hinges and pistons with real limits, a rigger that lifts crates and strains its joints, and a playtester that checks whether a level can be completed.
+
+
+| | |
+|---|---|
+| ![Automated playtest blocked](images/navigation-and-mechanics/automated-playtest-blocked.jpg)<br><sub>Automated playtest blocked</sub> | ![Automated playtest pass](images/navigation-and-mechanics/automated-playtest-pass.jpg)<br><sub>Automated playtest pass</sub> |
+| ![Hinge piston door](images/navigation-and-mechanics/hinge-piston-door.jpg)<br><sub>Hinge piston door</sub> | ![Navmesh](images/navigation-and-mechanics/navmesh.jpg)<br><sub>Navmesh</sub> |
+| ![Path before after break](images/navigation-and-mechanics/path-before-after-break.jpg)<br><sub>Path before after break</sub> | ![Patrol](images/navigation-and-mechanics/patrol.jpg)<br><sub>Patrol</sub> |
+| ![Piston mid swing](images/navigation-and-mechanics/piston-mid-swing.jpg)<br><sub>Piston mid swing</sub> | ![Piston open](images/navigation-and-mechanics/piston-open.jpg)<br><sub>Piston open</sub> |
+| ![Rigger blocked](images/navigation-and-mechanics/rigger-blocked.jpg)<br><sub>Rigger blocked</sub> | ![Rigger board](images/navigation-and-mechanics/rigger-board.jpg)<br><sub>Rigger board</sub> |
+| ![Rigger run](images/navigation-and-mechanics/rigger-run.jpg)<br><sub>Rigger run</sub> |  |
+
+### World and physics
+
+Objects on ramps, impacts, and the world panel that controls sun, sky, sea and ground.
+
+
+| | |
+|---|---|
+| ![Crate impact](images/world-and-physics/crate-impact.jpg)<br><sub>Crate impact</sub> | ![Crates on ramp](images/world-and-physics/crates-on-ramp.jpg)<br><sub>Crates on ramp</sub> |
+
+### Audio cues in the timeline
+
+Voice taunts, storm casts, impacts and laughs placed on the timeline with the action.
+
+
+| | |
+|---|---|
+| ![Director](images/audio-cues/director.jpg)<br><sub>Director</sub> | ![Impact](images/audio-cues/impact.jpg)<br><sub>Impact</sub> |
+| ![Laugh](images/audio-cues/laugh.jpg)<br><sub>Laugh</sub> | ![Storm cast](images/audio-cues/storm-cast.jpg)<br><sub>Storm cast</sub> |
+| ![Taunt](images/audio-cues/taunt.jpg)<br><sub>Taunt</sub> |  |
+
+### Roads and structures
 
 Road, bridge, viaduct and tunnel building inside the editor.
 
@@ -37,3 +287,15 @@ Road, bridge, viaduct and tunnel building inside the editor.
 | ![Viaduct](images/roads/viaduct-piers.jpg) | ![Viaduct lamps](images/roads/viaduct-lamps.jpg) |
 | ![Tunnel portal](images/roads/tunnel-portal.jpg) | ![Inside the tunnel](images/roads/tunnel-inside.jpg) |
 | ![Tunnel lights](images/roads/tunnel-lights.jpg) | ![Pier bearings](images/roads/pier-bearings.jpg) |
+
+### Recording gameplay
+
+The engine records its own gameplay, frame by frame, so a video looks the same however fast the computer is. That is how the clips above were made.
+
+## Status
+
+Active development. The engine and the games above run today; screenshots are taken from real sessions. Several areas (roads, planets, destruction, live nodes) are early and growing.
+
+## Terms
+
+All rights reserved. Screenshots and clips are shown to illustrate the project and may not be copied, redistributed or used to train other systems without permission. No source code or implementation details are published here.
