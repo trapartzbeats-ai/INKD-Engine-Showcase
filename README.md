@@ -336,8 +336,22 @@ A level generator builds rooms, halls or mazes over several floors, joins them w
 
 | | |
 |---|---|
+| ![Corridors](images/level-kit/sheet-corridors.jpg)<br><sub>Corridors</sub> | ![Supports](images/level-kit/sheet-supports.jpg)<br><sub>Supports</sub> |
+| ![Roofs](images/level-kit/sheet-roofs.jpg)<br><sub>Roofs</sub> | ![Outdoor pieces](images/level-kit/sheet-outdoor.jpg)<br><sub>Outdoor pieces</sub> |
+| ![Solid shapes](images/level-kit/sheet-solids.jpg)<br><sub>Solid shapes</sub> | ![Round shapes](images/level-kit/sheet-rounds.jpg)<br><sub>Round shapes</sub> |
+
+| | |
+|---|---|
 | ![Sliding door, closed](images/level-kit/door-closed.jpg)<br><sub>Sliding door, closed</sub> | ![Opening](images/level-kit/door-opening.jpg)<br><sub>Opening</sub> |
 | ![Open](images/level-kit/door-open.jpg)<br><sub>Open</sub> | ![A lift at the top of its run](images/level-kit/lift-at-top.jpg)<br><sub>A lift at the top of its run</sub> |
+
+### A library of sounds, made in code
+
+The engine ships with 274 sound effects (interface clicks, pickups, hits, explosions, shots, spells, footsteps, doors, weather, creatures, cards, vehicles and more), on top of its own 35. None of them is a recorded file: each one is worked out by the engine from a small recipe when it is first needed, so a sound is the same on every computer and costs almost nothing to store. Every sound comes in four slightly different takes, so a row of footsteps does not repeat, and the rain, wind, engine and force-field sounds loop without a click. The recipes and their renderer come from the open *plinkfx* collection (renderer MIT, sounds CC0), ported into the engine.
+
+| |
+|---|
+| ![Waveforms of 24 of the library's sounds, in six families](images/sound/sound-library-waveforms.jpg)<br><sub>24 of the 274 sounds, drawn from what the engine actually makes</sub> |
 
 ### Recording gameplay
 
