@@ -6,7 +6,7 @@ Everything below was made inside the engine. This repository holds **only pictur
 
 ## At a glance
 
-- **One studio, every discipline:** scene editor, 3D modeler, rigging and animation, materials and looks, effects, user-interface builder, world (sky, sea, ground, physics), audio cues, navigation, automated playtesting, video recording of gameplay, controller and touch input, generated ground and levels, and a library of sound effects made in code.
+- **One studio, every discipline:** scene editor, 3D modeler, rigging and animation, materials and looks, effects, user-interface builder (including editing it live over the running game), world (sky, sea, ground, physics), audio cues, navigation, automated playtesting, video recording of gameplay, controller and touch input, generated ground and levels, and a library of sound effects made in code.
 - **Built for human + AI collaboration:** everything a person can do with the mouse, an agent can do by command, and the engine can show the agent what it built so it can check and correct it.
 - **Made by playing games on it:** each feature came from a real game that needed it, then went into the engine so the next game gets it for free.
 - **Tested:** 180 automated test files, plus recorded evidence (screenshots and clips) for visible features.
@@ -243,6 +243,21 @@ A UI editor for menus, cards and heads-up displays, with live play preview.
 |---|---|
 | ![Level cards](images/game-ui/level-cards.jpg)<br><sub>Level cards</sub> | ![Ui editor layers](images/game-ui/ui-editor-layers.jpg)<br><sub>Ui editor layers</sub> |
 | ![Ui editor play](images/game-ui/ui-editor-play.jpg)<br><sub>Ui editor play</sub> |  |
+
+### Live UI: edit the game's UI over the running game
+
+The game stands still and its own menus and heads-up display are edited right where they are drawn, with the real values and animations behind them. Pick a box, drag it, resize it from its corner; it snaps to the edges and middles of what is around it. A small dot at the box's corner opens a ring of quick edits (colour, words, bigger, smaller, copy, hide, delete). Everything else sits in a window of its own that can be moved aside or folded away: chips that show what a player sees on each screen (play, paused, level up, dead, won, title), triggers for the UI's own show, hide and toggle actions, sliders to try game values such as health or score, and align buttons. The colour picker is the editor's own and handles gradients stop by stop.
+
+| | |
+|---|---|
+| ![The dead screen with a handle over every box](images/live-ui/dead-screen-handles.jpg)<br><sub>The game's dead screen, stood still, with a handle over every box and the window at the right</sub> | ![The dot and its ring of quick edits](images/live-ui/quick-edit-ring.jpg)<br><sub>Pick a box and a dot opens a ring of quick edits</sub> |
+| ![The colour picker on a gradient](images/live-ui/colour-picker-gradient.jpg)<br><sub>The colour picker, here editing one stop of a button's gradient</sub> | |
+
+The game can be shown at an exact screen size, scaled to be seen whole beside the window: phones, tablets in portrait and landscape, laptops and monitors up to ultrawide, and TVs from 720p to 4K with a title-safe line. The game is laid out at the real size, so what is seen is what a player on that screen gets.
+
+| | | |
+|---|---|---|
+| ![The pause screen at 390 by 844](images/live-ui/phone-390x844.jpg)<br><sub>A phone, 390 × 844</sub> | ![The dead screen at 768 by 1024](images/live-ui/tablet-768x1024.jpg)<br><sub>A tablet, 768 × 1024</sub> | ![A TV at 1920 by 1080 with the safe area](images/live-ui/tv-1080p-safe-area.jpg)<br><sub>A TV, 1920 × 1080, with the safe area dashed</sub> |
 
 ### Breaking things
 
