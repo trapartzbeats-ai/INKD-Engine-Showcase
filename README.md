@@ -6,10 +6,10 @@ Everything below was made inside the engine. This repository holds **only pictur
 
 ## At a glance
 
-- **One studio, every discipline:** scene editor, 3D modeler, rigging and animation, materials and looks, effects, user-interface builder, world (sky, sea, ground, physics), audio cues, navigation, automated playtesting, and video recording of gameplay.
+- **One studio, every discipline:** scene editor, 3D modeler, rigging and animation, materials and looks, effects, user-interface builder, world (sky, sea, ground, physics), audio cues, navigation, automated playtesting, video recording of gameplay, generated ground and levels, and a library of sound effects made in code.
 - **Built for human + AI collaboration:** everything a person can do with the mouse, an agent can do by command, and the engine can show the agent what it built so it can check and correct it.
 - **Made by playing games on it:** each feature came from a real game that needed it, then went into the engine so the next game gets it for free.
-- **Tested:** 168 automated test files, plus recorded evidence (screenshots and clips) for visible features.
+- **Tested:** 180 automated test files, plus recorded evidence (screenshots and clips) for visible features.
 - **Several games** already run on it (see below).
 
 ## Games made with the engine
@@ -287,6 +287,44 @@ Road, bridge, viaduct and tunnel building inside the editor.
 | ![Viaduct](images/roads/viaduct-piers.jpg) | ![Viaduct lamps](images/roads/viaduct-lamps.jpg) |
 | ![Tunnel portal](images/roads/tunnel-portal.jpg) | ![Inside the tunnel](images/roads/tunnel-inside.jpg) |
 | ![Tunnel lights](images/roads/tunnel-lights.jpg) | ![Pier bearings](images/roads/pier-bearings.jpg) |
+
+### Ground that is made, not drawn
+
+Nine kinds of generated ground (hills, mountains, plains, dunes, a canyon, craters, an archipelago, fractal and faulted land) that can be terraced, smoothed and worn down by slides and running water, with an edge that fades or sinks under the sea. The same ground is what characters walk on and roads are cut into.
+
+| | |
+|---|---|
+| ![Generated ground: faulted plains, dunes, canyon, an eroded island, terraced hills](images/terrain/made-ground-variants.jpg)<br><sub>Generated ground: faulted plains, dunes, canyon, an eroded island, terraced hills</sub> | ![Mountains carved by erosion](images/terrain/eroded-mountains.jpg)<br><sub>Mountains carved by erosion</sub> |
+
+### Particles with trails and curves
+
+Soft dots, ribbons that trail behind every particle, and streaking sparks, with size and opacity that follow a curve over each particle's life. Bursts, smoke and confetti are presets.
+
+| | |
+|---|---|
+| ![Ribbon trails, soft dots, smoke and sparks](images/particles/five-emitters.jpg)<br><sub>Ribbon trails, soft dots, smoke and sparks</sub> | ![Spark streaks that follow their speed](images/particles/spark-streaks.jpg)<br><sub>Spark streaks that follow their speed</sub> |
+
+### Generated levels and a modular kit
+
+A level generator builds rooms, halls or mazes over several floors, joins them with stairs, locks doors and hides their keys, then asks the navigation system whether a walker can really get through. It builds from a kit of over 170 modular pieces (walls, floors, stairs, doors, lifts, traps, supports, roofs) made in the engine's own modeler, and the pieces work: doors slide, lifts carry, plates trigger.
+
+| | |
+|---|---|
+| ![A generated level from above](images/generated-levels/level-from-above.jpg)<br><sub>A generated level from above</sub> | ![Stairwell and rooms, game camera](images/generated-levels/stairwell-closeup.jpg)<br><sub>Stairwell and rooms, game camera</sub> |
+| ![Two locked doors in a row, with their keys](images/generated-levels/kit-two-locks.jpg)<br><sub>Two locked doors in a row, with their keys</sub> | ![Maze style, built from the kit](images/generated-levels/kit-grid-maze.jpg)<br><sub>Maze style, built from the kit</sub> |
+| ![Rooms and working doors](images/generated-levels/kit-grid-rooms-and-doors.jpg)<br><sub>Rooms and working doors</sub> | ![A four-storey tower, outside](images/generated-levels/tower-four-floors-outside.jpg)<br><sub>A four-storey tower, outside</sub> |
+| ![Top floor of the tower](images/generated-levels/tower-four-floors-top.jpg)<br><sub>Top floor of the tower</sub> |  |
+
+| | |
+|---|---|
+| ![Walls](images/level-kit/sheet-walls.jpg)<br><sub>Walls</sub> | ![Floors](images/level-kit/sheet-floors.jpg)<br><sub>Floors</sub> |
+| ![Stairs, ramps and ladders](images/level-kit/sheet-traversal.jpg)<br><sub>Stairs, ramps and ladders</sub> | ![Doors, gates and windows](images/level-kit/sheet-openings.jpg)<br><sub>Doors, gates and windows</sub> |
+| ![Gameplay pieces](images/level-kit/sheet-gameplay.jpg)<br><sub>Gameplay pieces</sub> | ![Pieces the level generator uses](images/level-kit/sheet-generator.jpg)<br><sub>Pieces the level generator uses</sub> |
+
+| | |
+|---|---|
+| ![Sliding door, closed](images/level-kit/door-closed.jpg)<br><sub>Sliding door, closed</sub> | ![Opening](images/level-kit/door-opening.jpg)<br><sub>Opening</sub> |
+| ![Open](images/level-kit/door-open.jpg)<br><sub>Open</sub> | ![A lift at the top of its run](images/level-kit/lift-at-top.jpg)<br><sub>A lift at the top of its run</sub> |
 
 ### Recording gameplay
 
