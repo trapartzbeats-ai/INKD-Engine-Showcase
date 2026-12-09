@@ -9,7 +9,7 @@ Everything below was made inside the engine. This repository holds **only pictur
 - **One studio, every discipline:** scene editor, 3D modeler, rigging and animation, materials and looks, effects, user-interface builder (including editing it live over the running game), world (sky, sea, ground, physics), audio cues, navigation, automated playtesting, video recording of gameplay, controller and touch input, generated ground and levels, and a library of sound effects made in code.
 - **Built for human + AI collaboration:** everything a person can do with the mouse, an agent can do by command, and the engine can show the agent what it built so it can check and correct it.
 - **Made by playing games on it:** each feature came from a real game that needed it, then went into the engine so the next game gets it for free.
-- **Tested:** 180 automated test files, plus recorded evidence (screenshots and clips) for visible features.
+- **Tested:** More than 200 automated test files, plus recorded evidence (screenshots and clips) for visible features.
 - **Several games** already run on it (see below).
 
 ## Games made with the engine
@@ -258,6 +258,32 @@ The game can be shown at an exact screen size, scaled to be seen whole beside th
 | | | |
 |---|---|---|
 | ![The pause screen at 390 by 844](images/live-ui/phone-390x844.jpg)<br><sub>A phone, 390 × 844</sub> | ![The dead screen at 768 by 1024](images/live-ui/tablet-768x1024.jpg)<br><sub>A tablet, 768 × 1024</sub> | ![A TV at 1920 by 1080 with the safe area](images/live-ui/tv-1080p-safe-area.jpg)<br><sub>A TV, 1920 × 1080, with the safe area dashed</sub> |
+
+### The UI engine: HUDs, menus, systems and world panels
+
+Game interfaces are built from boxes in the engine's own editor and kept with the scene, so a menu or heads-up display is data, not code. The same system produces a whole HUD with its own character, an inventory, a skill tree, a settings screen and a dialogue box without special code for any one game.
+
+- **Look:** themes that change a whole interface at once, fonts, rich text, glow, shadows, shapes and masks, blend modes, filters, nine-slice frames, pixel art, and shader materials behind any box.
+- **Layout and parts:** rows, columns, grids and rings; lists drawn from data; reusable pieces with parameters; scrolling, sliders, dropdowns, text fields, drag and drop, tabs and tooltips; pad and keyboard navigation.
+- **Motion:** keyframes, springs, sequences between screens, moving type, particles, morphing shapes, values that react to the music, and damage that cracks a box.
+- **In the world:** the same screens can stand in the 3D world on flat or curved panels, hang over a character, show a camera feed or a 3D preview, and be pointed at with a mouse, a controller or a gaze.
+- **Game systems:** quests, charts and tables, notifications, branching dialogue, language switching, skill trees, crafting and trading, key rebinding, text size, contrast and colour-vision options, and UI sounds.
+- **A showcase and a library:** eleven demonstration interfaces and 23 ready-made pieces that can be loaded or dropped into any scene, and a report that scores the whole capability checklist against what is built.
+
+| | |
+|---|---|
+| ![A whole game HUD built from boxes, shapes and a theme: no art files, no game code](images/ui-engine/game-hud-built-from-boxes.jpg)<br><sub>A whole game HUD built from boxes, shapes and a theme: no art files, no game code</sub> | ![Five ready-made library pieces put into an empty scene make a HUD in seconds](images/ui-engine/hud-from-library-pieces.jpg)<br><sub>Five ready-made library pieces put into an empty scene make a HUD in seconds</sub> |
+| ![One stat card drawn five times with different values: a reusable piece with parameters](images/ui-engine/stat-card-prefabs.jpg)<br><sub>One stat card drawn five times with different values: a reusable piece with parameters</sub> | ![An inventory grid drawn from data, with hover and selected looks and tooltips](images/ui-engine/inventory-bag.jpg)<br><sub>An inventory grid drawn from data, with hover and selected looks and tooltips</sub> |
+| ![Items dragged between slots](images/ui-engine/inventory-drag-and-drop.jpg)<br><sub>Items dragged between slots</sub> | ![A ring menu: boxes placed round a circle](images/ui-engine/skills-ring.jpg)<br><sub>A ring menu: boxes placed round a circle</sub> |
+| ![A skill tree with connector lines that follow the boxes](images/ui-engine/skill-tree-connectors.jpg)<br><sub>A skill tree with connector lines that follow the boxes</sub> | ![Motion: keyframes, springs, sequences, particles, moving type and morphing outlines](images/ui-engine/motion-lab.jpg)<br><sub>Motion: keyframes, springs, sequences, particles, moving type and morphing outlines</sub> |
+| ![A box that cracks, shakes and glitches as damage rises](images/ui-engine/motion-lab-damage.jpg)<br><sub>A box that cracks, shakes and glitches as damage rises</sub> | ![A menu drawn onto a curved panel standing in the 3D world](images/ui-engine/curved-world-panel.jpg)<br><sub>A menu drawn onto a curved panel standing in the 3D world</sub> |
+| ![An item card with a live 3D preview inside it](images/ui-engine/item-card-3d-preview.jpg)<br><sub>An item card with a live 3D preview inside it</sub> | ![Panels in the world: a monitor showing a camera feed, a card, a nameplate over a character](images/ui-engine/spatial-lab.jpg)<br><sub>Panels in the world: a monitor showing a camera feed, a card, a nameplate over a character</sub> |
+| ![A quest list drawn from data, with a feed of notifications](images/ui-engine/quests-and-toast-feed.jpg)<br><sub>A quest list drawn from data, with a feed of notifications</sub> | ![Line, bar, donut and radar charts and a ranked table, fed by values](images/ui-engine/charts-and-leaderboard.jpg)<br><sub>Line, bar, donut and radar charts and a ranked table, fed by values</sub> |
+| ![Branching dialogue with numbered choices](images/ui-engine/branching-dialogue.jpg)<br><sub>Branching dialogue with numbered choices</sub> | ![Save slots, and the whole screen switched to another language](images/ui-engine/save-slots-in-french.jpg)<br><sub>Save slots, and the whole screen switched to another language</sub> |
+| ![Eighteen shader materials behind boxes](images/ui-engine/shader-gallery.jpg)<br><sub>Eighteen shader materials behind boxes</sub> | ![Shaders doing a job: a liquid health tank, a hologram card, touch ripples, audio bars](images/ui-engine/shaders-in-use.jpg)<br><sub>Shaders doing a job: a liquid health tank, a hologram card, touch ripples, audio bars</sub> |
+| ![The same shader screen on a curved panel in the world](images/ui-engine/shaders-on-world-panel.jpg)<br><sub>The same shader screen on a curved panel in the world</sub> | ![Skill points: a locked node refuses and says why](images/ui-engine/skill-points.jpg)<br><sub>Skill points: a locked node refuses and says why</sub> |
+| ![Crafting recipes with ingredient counts that follow the bag](images/ui-engine/crafting.jpg)<br><sub>Crafting recipes with ingredient counts that follow the bag</sub> | ![Key rebinding: press a box, then the key](images/ui-engine/key-rebinding.jpg)<br><sub>Key rebinding: press a box, then the key</sub> |
+| ![Pictures, a nine-slice frame, pixel art, blend modes, shadows and corners](images/ui-engine/look-lab-surfaces.jpg)<br><sub>Pictures, a nine-slice frame, pixel art, blend modes, shadows and corners</sub> | ![Rich text, filters and edge markers](images/ui-engine/look-lab-text-and-edges.jpg)<br><sub>Rich text, filters and edge markers</sub> |
 
 ### Breaking things
 
