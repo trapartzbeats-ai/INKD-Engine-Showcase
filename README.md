@@ -2,7 +2,7 @@
 
 **INKD** is a game engine and creative studio where people and AI agents can build a game together, play it, and check each other’s work in the same editor.
 
-[Interactive Score](#interactive-score) · [Living Replay](#living-replay) · [Boombox and UMBRA](#games-made-with-the-engine) · [Studio v2](#studio-v2) · [Modeling](#3d-modeling-inside-the-engine) · [Playtesting](#navigation-mechanics-and-automatic-playtesting) · [Status](#status)
+[What If Director](#what-if-director) · [Interactive Score](#interactive-score) · [Living Replay](#living-replay) · [Boombox and UMBRA](#games-made-with-the-engine) · [Studio v2](#studio-v2) · [Modeling](#3d-modeling-inside-the-engine) · [Playtesting](#navigation-mechanics-and-automatic-playtesting) · [Status](#status)
 
 ## At a glance
 
@@ -15,6 +15,19 @@
 | [<img src="images/pinball/neon-city.png" width="480" alt="The camera follows the ball toward three bright pink bumpers in Neon City">](images/pinball/neon-city.png)<br>Ride with the ball in Neon City. | [<img src="images/scrapline/the-yard.png" width="480" alt="Rook faces the first wave of robots among crates in the Yard">](images/scrapline/the-yard.png)<br>Survive three waves in the Yard. |
 
 Dewdrop and Black Tide are running in their web players. Pinball and Scrapline are running in Studio v2. This repository shares **screenshots and short clips only**. All rights reserved.
+
+## What If Director
+
+**Would an earlier start have saved the run?** In Studio v2 you can change one decision, play the two runs together and jump to the first event that changed. The solid figure belongs to that run. The translucent figure and dotted line show where the other run went.
+
+[![A performer rides the cyan lift in the original take. In the alternative, an amber bridge rises while the performer stays below.](images/what-if-director/comparison.png)](images/what-if-director/comparison.png)
+
+| One different connection | One earlier start |
+| --- | --- |
+| [![The follow camera shows two different heights on the same beat](images/what-if-director/follow.png)](images/what-if-director/follow.png) | [![At tick 64 the earlier runner activates a floor switch while the original runner is still approaching](images/what-if-director/switch.png)](images/what-if-director/switch.png) |
+| In *The Blackout*, both takes reach the same cue two seconds into the song. The connection decides which machine moves. | Start 35 ticks earlier and the lift opens before departure. Only that take solves the puzzle. |
+
+These are simplified inspection views. Save the comparison as a test to rerun after a change, or export a silent video with the decisions and event times. The concert below shows the same scene in Play.
 
 ## Interactive Score
 
@@ -482,7 +495,9 @@ The engine records its own gameplay, frame by frame, so a video looks the same h
 
 ## Status
 
-**16 December 2026 · Phase 9** — INKD passed 2,547 automated engine tests across 237 files. The Blackout, seven earlier games and a starter project ran in both web and Windows builds on one Windows machine. The concert also ran in Studio v2. The music ran continuously in individual tests on all three players. During simultaneous graphics tests, long stalls sometimes interrupted playback.
+**16 December 2026 · Phase 10** — INKD passed 2,560 automated engine tests across 238 files. What If Director reproduced both outcomes in two earlier projects. A new regression caught a one-byte change to the concert audio. Studio reopened the saved comparison from a restored backup.
+
+The Blackout, seven earlier games and a starter project ran in both web and Windows builds on one Windows machine. The concert also ran in Studio v2. The music ran continuously in individual tests on all three players. During simultaneous graphics tests, long stalls sometimes interrupted playback.
 
 Release checks still include listening to the music and transitions, trying a physical controller, playing without assistance, testing the native replay save dialog and installing on a clean machine.
 
