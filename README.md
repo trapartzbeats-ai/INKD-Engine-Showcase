@@ -2,7 +2,7 @@
 
 **INKD** is a game engine and creative studio where people and AI agents can build a game together, play it, and check each other’s work in the same editor.
 
-[Puzzle Intelligence](#puzzle-intelligence) · [Living Prefabs](#living-prefabs) · [What If Director](#what-if-director) · [Interactive Score](#interactive-score) · [Living Replay](#living-replay) · [Boombox and UMBRA](#games-made-with-the-engine) · [Studio v2](#studio-v2) · [Modeling](#3d-modeling-inside-the-engine) · [Playtesting](#navigation-mechanics-and-automatic-playtesting) · [Status](#status)
+[Verified Generation](#verified-generation) · [Puzzle Intelligence](#puzzle-intelligence) · [Living Prefabs](#living-prefabs) · [What If Director](#what-if-director) · [Interactive Score](#interactive-score) · [Living Replay](#living-replay) · [Boombox and UMBRA](#games-made-with-the-engine) · [Studio v2](#studio-v2) · [Modeling](#3d-modeling-inside-the-engine) · [Playtesting](#navigation-mechanics-and-automatic-playtesting) · [Status](#status)
 
 ## At a glance
 
@@ -15,6 +15,23 @@
 | [<img src="images/pinball/neon-city.png" width="480" alt="The camera follows the ball toward three bright pink bumpers in Neon City">](images/pinball/neon-city.png)<br>Ride with the ball in Neon City. | [<img src="images/scrapline/the-yard.png" width="480" alt="Rook faces the first wave of robots among crates in the Yard">](images/scrapline/the-yard.png)<br>Survive three waves in the Yard. |
 
 Dewdrop and Black Tide are running in their web players. Pinball and Scrapline are running in Studio v2. This repository shares **screenshots and short clips only**. All rights reserved.
+
+## Verified Generation
+
+**The floor plan says the path is clear. The courier gets stuck on a crate.**
+
+In *Sky Freight*, every delivery starts with a seed. Cross the roof, turn on A, B and C in order, then reach OUT. These two rooftops have the same goal and different routes.
+
+| Rooms · seed 1 | Maze · seed 5 |
+| --- | --- |
+| [![The yellow courier starts below a narrow passage on the left side of the roof](images/verified-generation/ready.png)](images/verified-generation/ready.png) | [![The alternate maze keeps an orange crate in the upper left passage](images/verified-generation/maze.png)](images/verified-generation/maze.png) |
+| The crate blocked step four. Studio cleared it and started the test again. | The courier finished on the first try, so the crate stayed. |
+
+[![Studio reports a successful 22-step replay after clearing the freight](images/verified-generation/panel.png)](images/verified-generation/panel.png)
+
+Studio only offers to replace the scene once the courier completes the route. The level comes with a test you can replay after you move a wall.
+
+[![All three relays are on and a green beam rises from the exit](images/verified-generation/solved.png)](images/verified-generation/solved.png)
 
 ## Puzzle Intelligence
 
@@ -524,6 +541,8 @@ These were driven with simulated controller readings and touch events; a real co
 The engine records its own gameplay, frame by frame, so a video looks the same however fast the computer is. That is how the clips above were made.
 
 ## Status
+
+**17 December 2026 · Phase 13** — Verified Generation tested 36 rooftops in *Sky Freight*. Thirteen passed on the first run. The other 23 passed after Studio cleared the blocking crate and sent the courier back to the start.
 
 **17 December 2026 · Phase 12** — Puzzle Intelligence is live in Studio v2. *Signal House* completed the same keyboard challenge in Studio and the web and Windows players. Each run asked for a clue, sent too early, recovered with one light still on and finished the transmission.
 
