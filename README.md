@@ -2,7 +2,7 @@
 
 **INKD** is a game engine and creative studio where people and AI agents can build a game together, play it, and check each other’s work in the same editor.
 
-[Living Prefabs](#living-prefabs) · [What If Director](#what-if-director) · [Interactive Score](#interactive-score) · [Living Replay](#living-replay) · [Boombox and UMBRA](#games-made-with-the-engine) · [Studio v2](#studio-v2) · [Modeling](#3d-modeling-inside-the-engine) · [Playtesting](#navigation-mechanics-and-automatic-playtesting) · [Status](#status)
+[Puzzle Intelligence](#puzzle-intelligence) · [Living Prefabs](#living-prefabs) · [What If Director](#what-if-director) · [Interactive Score](#interactive-score) · [Living Replay](#living-replay) · [Boombox and UMBRA](#games-made-with-the-engine) · [Studio v2](#studio-v2) · [Modeling](#3d-modeling-inside-the-engine) · [Playtesting](#navigation-mechanics-and-automatic-playtesting) · [Status](#status)
 
 ## At a glance
 
@@ -15,6 +15,21 @@
 | [<img src="images/pinball/neon-city.png" width="480" alt="The camera follows the ball toward three bright pink bumpers in Neon City">](images/pinball/neon-city.png)<br>Ride with the ball in Neon City. | [<img src="images/scrapline/the-yard.png" width="480" alt="Rook faces the first wave of robots among crates in the Yard">](images/scrapline/the-yard.png)<br>Survive three waves in the Yard. |
 
 Dewdrop and Black Tide are running in their web players. Pinball and Scrapline are running in Studio v2. This repository shares **screenshots and short clips only**. All rights reserved.
+
+## Puzzle Intelligence
+
+**You only get one transmission.** In *Signal House*, light all three banks before you send. The left switch flips A and B, the middle switch flips B alone, and the right switch flips B and C.
+
+[![All three banks are lit and a green beacon rises over Signal House](images/puzzle-intelligence/solved.png)](images/puzzle-intelligence/solved.png)
+
+| Ask for a clue | Send too soon |
+| --- | --- |
+| [![The hint explains how to use the left switch with B already lit](images/puzzle-intelligence/clue.png)](images/puzzle-intelligence/clue.png) | [![The transmitter has fired with only B lit. The sign directs the player to rewind.](images/puzzle-intelligence/blocked.png)](images/puzzle-intelligence/blocked.png) |
+| Return to the hint pad for the next move. The answer changes as you play. | Rewind restores the last solvable state. You keep B. |
+
+**Turn a solution into a test.** In Studio v2, preview B and ask for the remaining moves. The character walks the full route on a copy of the scene. Studio checks each pad and the final transmission before saving the test. Put a wall in the way and the same walk can fail.
+
+[![Studio shows A, C and SEND as the remaining moves and reports 13 successful test steps](images/puzzle-intelligence/panel.png)](images/puzzle-intelligence/panel.png)
 
 ## Living Prefabs
 
@@ -509,6 +524,10 @@ These were driven with simulated controller readings and touch events; a real co
 The engine records its own gameplay, frame by frame, so a video looks the same however fast the computer is. That is how the clips above were made.
 
 ## Status
+
+**17 December 2026 · Phase 12** — Puzzle Intelligence is live in Studio v2. *Signal House* completed the same keyboard challenge in Studio and the web and Windows players. Each run asked for a clue, sent too early, recovered with one light still on and finished the transmission.
+
+Studio saved the solution as a 13-step test and replayed it after reopening. A separate test placed a wall across an otherwise valid route. The character failed to reach the first switch and the test caught it. All 2,591 engine cases passed, including the 2,575 from Phase 11.
 
 **16 December 2026 · Phase 11** — Living Prefabs brings the Rescue Elevator to Studio v2. Harbor Rescue and Polar Relay ran in Studio, on the web and in Windows builds. In a restored copy of Studio, both lifts held their riders during a power cut and finished the trip when power returned. The second harbor lift stayed downstairs.
 
