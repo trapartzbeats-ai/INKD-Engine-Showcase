@@ -1,16 +1,34 @@
-# INKD Engine: a showcase
+# INKD Engine showcase
 
-**INKD** is a game engine and creative studio built around one idea: *a person and an AI agent should be able to build a finished game together, in the same workspace, and check each other's work.*
+**INKD** is a game engine and creative studio where people and AI agents can build a game together, play it, and check each other’s work in the same editor.
 
-Everything below was made inside the engine. This repository holds **only pictures and short clips**. The source code is not published. No license is granted for anything here; all rights reserved.
+[Living Replay](#living-replay) · [Boombox and UMBRA](#games-made-with-the-engine) · [Studio v2](#studio-v2) · [Modeling](#3d-modeling-inside-the-engine) · [Playtesting](#navigation-mechanics-and-automatic-playtesting) · [Status](#status)
 
 ## At a glance
 
-- **One studio, every discipline:** scene editor, 3D modeler, rigging and animation, materials and looks, effects, user-interface builder (including editing it live over the running game), world (sky, sea, ground, physics), audio cues, navigation, automated playtesting, video recording of gameplay, controller and touch input, generated ground and levels, and a library of sound effects made in code.
-- **Built for human + AI collaboration:** everything a person can do with the mouse, an agent can do by command, and the engine can show the agent what it built so it can check and correct it.
-- **Made by playing games on it:** each feature came from a real game that needed it, then went into the engine so the next game gets it for free.
-- **Tested:** More than 200 automated test files, plus recorded evidence (screenshots and clips) for visible features.
-- **Several games** already run on it (see below).
+| Dewdrop | Black Tide |
+| --- | --- |
+| [<img src="images/dewdrop/first-light.png" width="480" alt="A frog faces eight hops across the lily pads of First Light">](images/dewdrop/first-light.png)<br>Reach the gold flower in eight hops. | [<img src="images/black-tide/platform-09.png" width="480" alt="Drones hover over the rain-slick deck of Platform 09">](images/black-tide/platform-09.png)<br>Restore six relays on Platform 09. |
+
+| Pinball Critical Impact | Scrapline |
+| --- | --- |
+| [<img src="images/pinball/neon-city.png" width="480" alt="The camera follows the ball toward three bright pink bumpers in Neon City">](images/pinball/neon-city.png)<br>Ride with the ball in Neon City. | [<img src="images/scrapline/the-yard.png" width="480" alt="Rook faces the first wave of robots among crates in the Yard">](images/scrapline/the-yard.png)<br>Survive three waves in the Yard. |
+
+Dewdrop and Black Tide are running in their web players. Pinball and Scrapline are running in Studio v2. This repository shares **screenshots and short clips only**. All rights reserved.
+
+## Living Replay
+
+**Why did the lift miss its departure?** The switch worked. The lift reached the top on tick 130, nine ticks too late. Living Replay lets you change one input and see when the two runs diverge.
+
+| Studio Play · Approach | Studio Play · Lift raised |
+| --- | --- |
+| [![An orange runner approaches the yellow switch in Studio Play](images/living-replay/approach.png)](images/living-replay/approach.png) | [![The runner stands on the switch with the green lift raised](images/living-replay/raised.png)](images/living-replay/raised.png) |
+
+In **Tools → Compare A and B**, we moved the start of the run 35 ticks earlier. The switch now fires on tick 64 instead of 99. The lift reaches the top on tick 95, ahead of the same departure cue on tick 121.
+
+[![Studio compares the recorded run with the earlier start and shows when the switch and lift responded](images/living-replay/compare.png)](images/living-replay/compare.png)
+
+Living Replay records up to ten seconds of keyboard input for one character in a small scene. Reopen the take, step through the recorded positions, and try a different timing in an isolated simulation. The scene and saved progress stay intact.
 
 ## Games made with the engine
 
@@ -64,7 +82,7 @@ Frames from the second demo clip:
 
 ### UMBRA: BLACKOUT
 
-A second, very different game built on the same engine in parallel: a stealth game about light and shadow. Douse lanterns, project and recall a shadow double, pull guards into the dark, steal a seal and get out. It also exercises the engine's cross-system "substance" rules (heat, moisture, charge) and mission flow.
+UMBRA is a stealth game about light and shadow. Douse lanterns, project and recall a shadow double, pull guards into the dark, steal a seal and get out. It also exercises the engine's cross-system "substance" rules (heat, moisture, charge) and mission flow.
 
 
 | | |
@@ -78,9 +96,7 @@ A second, very different game built on the same engine in parallel: a stealth ga
 | ![Ninja gameplay](images/umbra/ninja-gameplay.jpg)<br><sub>The new ninja in play</sub> | ![Ninja turnaround](images/umbra/ninja-turnaround.jpg)<br><sub>Ninja turnaround</sub> |
 | ![Shadow ink trail](images/umbra/shadow-ink-trail.jpg)<br><sub>The projected shadow leaves an ink trail</sub> | ![Carried lantern pull](images/umbra/carried-lantern-pull.jpg)<br><sub>Pulling a guard into the dark</sub> |
 | ![Paper Lantern Compound](images/umbra/paper-lantern-compound.jpg)<br><sub>A second level: the Paper Lantern Compound</sub> | ![Compound finisher](images/umbra/compound-finisher.jpg)<br><sub>Timed finisher</sub> |
-| ![Compound layout](images/umbra/compound-layout.jpg)<br><sub>Layout of the compound</sub> | |
-
-| ![The hood, flat and smoothed](images/umbra/hood-smoothing.jpg)<br><sub>The ninja's hood: the base mesh, and the same mesh with smooth shading and one live subdivision level</sub> | |
+| ![Compound layout](images/umbra/compound-layout.jpg)<br><sub>Layout of the compound</sub> | ![The hood, flat and smoothed](images/umbra/hood-smoothing.jpg)<br><sub>The ninja's hood: the base mesh, and the same mesh with smooth shading and one live subdivision level</sub> |
 
 All eight of the game's mechanics, played through the studio:
 
@@ -90,9 +106,41 @@ Clips: [the ninja and the shadow, 7 s](videos/umbra-ninja-shadow-gameplay.mp4) �
 
 ## What the studio can do
 
+### Studio v2
+
+Studio keeps each project’s assets and player progress separate. It can recover unsaved edits after an interruption. In Play, pause and advance one step at a time to see when an action takes effect.
+
+| Recover an edit | Test a route across scenes |
+| --- | --- |
+| [![Studio offers to bring back an unsaved scene after reopening](images/studio-v2/recover.png)](images/studio-v2/recover.png) | [![A seven-step playtest confirms arrival at the Harbor dock with the key](images/studio-v2/arrival.png)](images/studio-v2/arrival.png) |
+
+In the Harbor playtest, the character starts behind a locked gate. Studio checks the full route, from collecting the key and raising the gate to arriving on the dock with the key.
+
+Desktop Studio can package a folder project for the web or Windows. Here’s the build command in **Dewdrop** and a look at **UMBRA** running in its own web player.
+
+| Building Dewdrop | Moonwell Gate |
+| --- | --- |
+| [<img src="images/studio-v2/build.png" width="480" alt="Build for the web selected over Dewdrop’s pond in Studio">](images/studio-v2/build.png) | [<img src="images/umbra/moonwell-gate.png" width="480" alt="UMBRA’s ninja waits in shadow at the edge of a lantern’s light">](images/umbra/moonwell-gate.png) |
+
+### Fusion reactions
+
+A hit turns off collisions on the blue platform for two seconds. The crate falls through. When the platform becomes solid again, the crate stays on the floor.
+
+| Before the hit | After the timer expires |
+| --- | --- |
+| ![Orange crate resting on a blue platform](images/studio-v2/supported.png) | ![Orange crate on the floor beneath the restored platform](images/studio-v2/landed.png) |
+
+### Terrain and routes
+
+Studio saves the terrain settings, including rainfall and soil measurements. Reopen the scene to rebuild the water flow map and check a route through the same six roads.
+
+| Water flow in blue | Road route in yellow after reopening |
+| --- | --- |
+| [![Blue flow patterns under a grid of roads](images/studio-v2/flow.png)](images/studio-v2/flow.png) | [![Yellow line follows two roads around a corner in the reopened scene](images/studio-v2/route.png)](images/studio-v2/route.png) |
+
 ### The studio
 
-A launcher, a game-planning board, a scene editor, and agent-friendly panels, all in one window. A built-in A/B sandbox lets a change be tested against the original before it is kept.
+Artists can model, rig and animate characters, shape terrain, place audio cues and edit a game’s interface while it runs. A planning board, scene editor and A/B sandbox share one window. People and agents can compare a change with the original before keeping it.
 
 
 | | |
@@ -421,7 +469,9 @@ The engine records its own gameplay, frame by frame, so a video looks the same h
 
 ## Status
 
-Active development. The engine and the games above run today; screenshots are taken from real sessions. Several areas (roads, planets, destruction, live nodes) are early and growing.
+**16 December 2026 · Phase 8** — INKD is in active development. The latest local run passed 2,534 automated engine tests across 236 files. All seven games shown here and a starter project ran in both web and Windows builds on one Windows machine.
+
+The remaining release checks include a clean installation on another machine, unassisted playthroughs, listening tests and the native dialog for saving a replay.
 
 ## Terms
 
