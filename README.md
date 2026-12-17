@@ -2,7 +2,7 @@
 
 **INKD** is a game engine and creative studio where people and AI agents can build a game together, play it, and check each other’s work in the same editor.
 
-[What If Director](#what-if-director) · [Interactive Score](#interactive-score) · [Living Replay](#living-replay) · [Boombox and UMBRA](#games-made-with-the-engine) · [Studio v2](#studio-v2) · [Modeling](#3d-modeling-inside-the-engine) · [Playtesting](#navigation-mechanics-and-automatic-playtesting) · [Status](#status)
+[Living Prefabs](#living-prefabs) · [What If Director](#what-if-director) · [Interactive Score](#interactive-score) · [Living Replay](#living-replay) · [Boombox and UMBRA](#games-made-with-the-engine) · [Studio v2](#studio-v2) · [Modeling](#3d-modeling-inside-the-engine) · [Playtesting](#navigation-mechanics-and-automatic-playtesting) · [Status](#status)
 
 ## At a glance
 
@@ -15,6 +15,21 @@
 | [<img src="images/pinball/neon-city.png" width="480" alt="The camera follows the ball toward three bright pink bumpers in Neon City">](images/pinball/neon-city.png)<br>Ride with the ball in Neon City. | [<img src="images/scrapline/the-yard.png" width="480" alt="Rook faces the first wave of robots among crates in the Yard">](images/scrapline/the-yard.png)<br>Survive three waves in the Yard. |
 
 Dewdrop and Black Tide are running in their web players. Pinball and Scrapline are running in Studio v2. This repository shares **screenshots and short clips only**. All rights reserved.
+
+## Living Prefabs
+
+**What happens when you cut power mid-ride?** In *Harbor Rescue*, the amber platform stops under its rider. The blue elevator beside it keeps working. Restore power and the amber car finishes the trip.
+
+[![The amber car is at floor 2 with its rider while the blue car waits on floor 1](images/living-prefabs/harbor.png)](images/living-prefabs/harbor.png)
+
+| One circuit goes down | A different station |
+| --- | --- |
+| [![The left lift reads OFF while the right lift still shows floor 1](images/living-prefabs/outage.png)](images/living-prefabs/outage.png) | [![The same elevator carries an orange rider to the upper walkway in Polar Relay](images/living-prefabs/polar.png)](images/living-prefabs/polar.png) |
+| The red indicator marks a power cut. Each lift remembers its own breaker setting. | *Polar Relay* uses the same lift with a blue finish and a different arrival sound. |
+
+Open **Tools → Living prefabs** in Studio v2. Pick a finish and sound, place the elevator, then check the ride and power recovery. Duplicate it to get another working lift with separate controls. The built-in checks test the mechanism. Play the level to check that a rider can board and clear the upper landing.
+
+[![The Living prefabs panel in Studio shows a passing ride and recovery check alongside both editable elevators](images/living-prefabs/inspector.png)](images/living-prefabs/inspector.png)
 
 ## What If Director
 
@@ -494,6 +509,10 @@ These were driven with simulated controller readings and touch events; a real co
 The engine records its own gameplay, frame by frame, so a video looks the same however fast the computer is. That is how the clips above were made.
 
 ## Status
+
+**16 December 2026 · Phase 11** — Living Prefabs brings the Rescue Elevator to Studio v2. Harbor Rescue and Polar Relay ran in Studio, on the web and in Windows builds. In a restored copy of Studio, both lifts held their riders during a power cut and finished the trip when power returned. The second harbor lift stayed downstairs.
+
+All 2,575 automated engine tests passed across 239 files, including the 2,560 cases from Phase 10. The 15 new cases cover placement, copying, saved power, travel and recovery.
 
 **16 December 2026 · Phase 10** — INKD passed 2,560 automated engine tests across 238 files. What If Director reproduced both outcomes in two earlier projects. A new regression caught a one-byte change to the concert audio. Studio reopened the saved comparison from a restored backup.
 
