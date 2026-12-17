@@ -2,7 +2,7 @@
 
 **INKD** is a game engine and creative studio where people and AI agents can build a game together, play it, and check each other’s work in the same editor.
 
-[Living Replay](#living-replay) · [Boombox and UMBRA](#games-made-with-the-engine) · [Studio v2](#studio-v2) · [Modeling](#3d-modeling-inside-the-engine) · [Playtesting](#navigation-mechanics-and-automatic-playtesting) · [Status](#status)
+[Interactive Score](#interactive-score) · [Living Replay](#living-replay) · [Boombox and UMBRA](#games-made-with-the-engine) · [Studio v2](#studio-v2) · [Modeling](#3d-modeling-inside-the-engine) · [Playtesting](#navigation-mechanics-and-automatic-playtesting) · [Status](#status)
 
 ## At a glance
 
@@ -15,6 +15,19 @@
 | [<img src="images/pinball/neon-city.png" width="480" alt="The camera follows the ball toward three bright pink bumpers in Neon City">](images/pinball/neon-city.png)<br>Ride with the ball in Neon City. | [<img src="images/scrapline/the-yard.png" width="480" alt="Rook faces the first wave of robots among crates in the Yard">](images/scrapline/the-yard.png)<br>Survive three waves in the Yard. |
 
 Dewdrop and Black Tide are running in their web players. Pinball and Scrapline are running in Studio v2. This repository shares **screenshots and short clips only**. All rights reserved.
+
+## Interactive Score
+
+**The Blackout** puts you behind the patch bay for a 30-second concert. One bass cable can power either the freight lift or the house lights. Each choice changes the bass line on the next downbeat. Watch the second camera in the upper right for a view from the wings.
+
+[![The blue freight lift carries the performer up to the roof in Studio Play](images/interactive-score/lift.png)](images/interactive-score/lift.png)
+
+| House lights | Unplugged |
+| --- | --- |
+| [![Amber spotlights reveal a walkway on the right of the stage](images/interactive-score/lights.png)](images/interactive-score/lights.png) | [![The timer reaches zero with the bass cable disconnected and both machines off](images/interactive-score/dark.png)](images/interactive-score/dark.png) |
+| Switch to a syncopated bass line and bring up the walkway. | Leave the cable out and the performer stays on the lower stage. |
+
+The lift image comes from Studio v2. Both views below it come from the standalone web player. In a separate Living Replay check, changing one input sent power to a different machine exactly two seconds into the same song.
 
 ## Living Replay
 
@@ -469,9 +482,9 @@ The engine records its own gameplay, frame by frame, so a video looks the same h
 
 ## Status
 
-**16 December 2026 · Phase 8** — INKD is in active development. The latest local run passed 2,534 automated engine tests across 236 files. All seven games shown here and a starter project ran in both web and Windows builds on one Windows machine.
+**16 December 2026 · Phase 9** — INKD passed 2,547 automated engine tests across 237 files. The Blackout, seven earlier games and a starter project ran in both web and Windows builds on one Windows machine. The concert also ran in Studio v2. The music ran continuously in individual tests on all three players. During simultaneous graphics tests, long stalls sometimes interrupted playback.
 
-The remaining release checks include a clean installation on another machine, unassisted playthroughs, listening tests and the native dialog for saving a replay.
+Release checks still include listening to the music and transitions, trying a physical controller, playing without assistance, testing the native replay save dialog and installing on a clean machine.
 
 ## Terms
 
