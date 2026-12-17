@@ -2,7 +2,7 @@
 
 **INKD** is a game engine and creative studio where people and AI agents can build a game together, play it, and check each other’s work in the same editor.
 
-[Verified Generation](#verified-generation) · [Puzzle Intelligence](#puzzle-intelligence) · [Living Prefabs](#living-prefabs) · [What If Director](#what-if-director) · [Interactive Score](#interactive-score) · [Living Replay](#living-replay) · [Boombox and UMBRA](#games-made-with-the-engine) · [Studio v2](#studio-v2) · [Modeling](#3d-modeling-inside-the-engine) · [Playtesting](#navigation-mechanics-and-automatic-playtesting) · [Status](#status)
+[Persistent Worlds](#persistent-worlds) · [Verified Generation](#verified-generation) · [Puzzle Intelligence](#puzzle-intelligence) · [Living Prefabs](#living-prefabs) · [What If Director](#what-if-director) · [Interactive Score](#interactive-score) · [Living Replay](#living-replay) · [Boombox and UMBRA](#games-made-with-the-engine) · [Studio v2](#studio-v2) · [Modeling](#3d-modeling-inside-the-engine) · [Playtesting](#navigation-mechanics-and-automatic-playtesting) · [Status](#status)
 
 ## At a glance
 
@@ -15,6 +15,22 @@
 | [<img src="images/pinball/neon-city.png" width="480" alt="The camera follows the ball toward three bright pink bumpers in Neon City">](images/pinball/neon-city.png)<br>Ride with the ball in Neon City. | [<img src="images/scrapline/the-yard.png" width="480" alt="Rook faces the first wave of robots among crates in the Yard">](images/scrapline/the-yard.png)<br>Survive three waves in the Yard. |
 
 Dewdrop and Black Tide are running in their web players. Pinball and Scrapline are running in Studio v2. This repository shares **screenshots and short clips only**. All rights reserved.
+
+## Persistent Worlds
+
+**Which crossing will survive the storm?**
+
+In *The Wet Season*, a courier has two trips to make. A storm hits between them. The road you build and the water you drain on the first trip change the route for the relief delivery.
+
+| Build a causeway | Watch the flood arrive |
+| --- | --- |
+| [<img src="images/persistent-worlds/ready.png" width="480" alt="A yellow courier starts beside a flooded ford and a southern construction pad">](images/persistent-worlds/ready.png)<br>The river starts at 1.35 m. Walk south to BUILD to connect the banks. | [<img src="images/persistent-worlds/washout.png" width="480" alt="The high river has broken the north bridge but the new causeway still spans the river">](images/persistent-worlds/washout.png)<br>At 3.05 m, the north bridge is gone. The southern road still works after a reload. |
+
+Rewind the chapter, undo construction and try another choice.
+
+| Clear the drain | Keep the bridge |
+| --- | --- |
+| [<img src="images/persistent-worlds/drained.png" width="480" alt="Draining the river exposes a straight road across the middle">](images/persistent-worlds/drained.png)<br>At 0.35 m the ford reopens. The crossing shrinks from 22 metres to 14. | [<img src="images/persistent-worlds/protected.png" width="480" alt="The surge closes the middle lane while the north bridge survives">](images/persistent-worlds/protected.png)<br>The same storm now peaks at 1.05 m. Take the surviving bridge to deliver aid. |
 
 ## Verified Generation
 
@@ -541,6 +557,8 @@ These were driven with simulated controller readings and touch events; a real co
 The engine records its own gameplay, frame by frame, so a video looks the same however fast the computer is. That is how the clips above were made.
 
 ## Status
+
+**17 December 2026 · Phase 14** — [Persistent Worlds](#persistent-worlds) adds a two-chapter river crossing. A road, a working drain and a washed-out bridge all carry over. Players can rewind a decision or resume from a saved checkpoint.
 
 **17 December 2026 · Phase 13** — Verified Generation tested 36 rooftops in *Sky Freight*. Thirteen passed on the first run. The other 23 passed after Studio cleared the blocking crate and sent the courier back to the start.
 
