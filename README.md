@@ -2,7 +2,7 @@
 
 **INKD** is a game engine and creative studio where people and AI agents can build a game together, play it, and check each other’s work in the same editor.
 
-[Persistent Worlds](#persistent-worlds) · [Verified Generation](#verified-generation) · [Puzzle Intelligence](#puzzle-intelligence) · [Living Prefabs](#living-prefabs) · [What If Director](#what-if-director) · [Interactive Score](#interactive-score) · [Living Replay](#living-replay) · [Boombox and UMBRA](#games-made-with-the-engine) · [Studio v2](#studio-v2) · [Modeling](#3d-modeling-inside-the-engine) · [Playtesting](#navigation-mechanics-and-automatic-playtesting) · [Status](#status)
+[The Last Show](#the-last-show) · [Persistent Worlds](#persistent-worlds) · [Verified Generation](#verified-generation) · [Puzzle Intelligence](#puzzle-intelligence) · [Living Prefabs](#living-prefabs) · [What If Director](#what-if-director) · [Interactive Score](#interactive-score) · [Living Replay](#living-replay) · [Boombox and UMBRA](#games-made-with-the-engine) · [Studio v2](#studio-v2) · [Modeling](#3d-modeling-inside-the-engine) · [Playtesting](#navigation-mechanics-and-automatic-playtesting) · [Status](#status)
 
 ## At a glance
 
@@ -15,6 +15,26 @@
 | [<img src="images/pinball/neon-city.png" width="480" alt="The camera follows the ball toward three bright pink bumpers in Neon City">](images/pinball/neon-city.png)<br>Ride with the ball in Neon City. | [<img src="images/scrapline/the-yard.png" width="480" alt="Rook faces the first wave of robots among crates in the Yard">](images/scrapline/the-yard.png)<br>Survive three waves in the Yard. |
 
 Dewdrop and Black Tide are running in their web players. Pinball and Scrapline are running in Studio v2. This repository shares **screenshots and short clips only**. All rights reserved.
+
+## The Last Show
+
+**A storm is coming. Where will the city hold its last concert?**
+
+Start on a rooftop, restore power to the rescue lift and get relief supplies across the river. The road you leave open decides which stage hosts the show. Then choose what the bass powers.
+
+[![The Skyline benefit show with the performer on the raised platform and the bass routed to Fly Solo](images/the-last-show/skyline.png)](images/the-last-show/skyline.png)
+
+| Connect the rooftop | Rehearse the ending |
+| --- | --- |
+| [<img src="images/the-last-show/soundcheck.png" width="480" alt="The yellow courier starts beside a hint pad on a rooftop maze">](images/the-last-show/soundcheck.png)<br>The generator found a blocked route on step four. After repair, the courier cleared all 22 steps. | [<img src="images/the-last-show/rehearsal.png" width="480" alt="Two rehearsal displays beside the rescue elevator preview the solo and the walkway">](images/the-last-show/rehearsal.png)<br>The two displays replay the stage movements. Restore power and ride to the roof exit. |
+
+| Drain the river early | Build a new road |
+| --- | --- |
+| [<img src="images/the-last-show/bridge.png" width="480" alt="A reading of 1.05 metres and an intact bridge after the surge">](images/the-last-show/bridge.png)<br>The north bridge survives. Send aid over it to reach Skyline. | [<img src="images/the-last-show/causeway.png" width="480" alt="The water rises to 3.05 metres, leaving the new southern road open">](images/the-last-show/causeway.png)<br>The bridge washes out. Cross the causeway to reach Waterfront. |
+
+| Play the concert | Compare the performances |
+| --- | --- |
+| [<img src="images/the-last-show/waterfront.png" width="480" alt="The Waterfront stage with the bass routed to the illuminated walkway">](images/the-last-show/waterfront.png)<br>The band keeps playing as the bass changes destination on a bar line. Each venue has two endings. | [<img src="images/the-last-show/director.png" width="480" alt="Studio shows the performer rising on the left and the walkway opening on the right">](images/the-last-show/director.png)<br>Change one input on tick 1. The two machines start moving differently on tick 121, on the same musical cue. |
 
 ## Persistent Worlds
 
@@ -557,6 +577,8 @@ These were driven with simulated controller readings and touch events; a real co
 The engine records its own gameplay, frame by frame, so a video looks the same however fast the computer is. That is how the clips above were made.
 
 ## Status
+
+**17 December 2026 · Phase 15** — [The Last Show](#the-last-show) ties a generated puzzle, a rescue elevator, a changing river and a live score into one game. Two rehearsals let designers compare the musical routes in Studio. Clean-machine and hands-on release checks remain open.
 
 **17 December 2026 · Phase 14** — [Persistent Worlds](#persistent-worlds) adds a two-chapter river crossing. A road, a working drain and a washed-out bridge all carry over. Players can rewind a decision or resume from a saved checkpoint.
 
