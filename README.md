@@ -10,9 +10,13 @@ Boombox has eight seconds to catch the last train to Skyline. Run across both go
 
 [![Boombox lights the platform and catches the train to Skyline](images/last-train/play/last-train.gif)](videos/last-train.mp4?raw=true)
 
-[Download the full gameplay clip](videos/last-train.mp4?raw=true) · 15.6 seconds · 720p · 30 fps · silent
+[Watch with sound](videos/last-train.mp4?raw=true) · 15.6 seconds · 720p · 30 fps · [Hear the missed train](videos/last-train-miss.m4a?raw=true)
 
-In the playable build, use **A/D** or **←/→** to move. Return to the center ring and press **E** or **Enter** to board. **R** starts another run. We tested the sequence in Studio v2 and the standalone web and Windows players. This gallery contains the recording and stills only.
+The first ring brings in a drum beat. Board in time and a bell melody takes over. Stay on the platform and the rhythm falls away after three warning ticks. The lights follow the same 96 BPM pulse. The video pairs Studio gameplay with a mix built from that run’s music changes and sound cues.
+
+[![Boombox runs toward the door as the melody enters](images/last-train/play/boarding.png)](videos/last-train.mp4?raw=true)
+
+In the playable build, use **A/D** or **←/→** to move. Return to the center ring and press **E** or **Enter** to board. **R** starts another run. We tested the sequence in Studio v2 and the standalone web and Windows players. The gallery includes the video, audio and stills. The playable builds stay local.
 
 | Train arriving | Eight seconds to board |
 | --- | --- |
