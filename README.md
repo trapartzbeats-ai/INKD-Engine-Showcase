@@ -18,6 +18,20 @@ The first ring brings in a drum beat. Board in time and a bell melody takes over
 
 In the playable build, use **A/D** or **←/→** to move. Return to the center ring and press **E** or **Enter** to board. **R** starts another run. We tested the sequence in Studio v2 and the standalone web and Windows players. The gallery includes the video, audio and stills. The playable builds stay local.
 
+### R13 · Material Intelligence
+
+[![The open train seen across the tiled platform](images/last-train/r13/open.png)](images/last-train/r13/open.png)
+
+Follow the light across the tiled platform to the train. The canopy glints off the coated doors and aluminum trim. Grain runs along the wooden bench, while rubber seals frame the recessed glass.
+
+| Waiting on the platform | Crossing the threshold |
+| --- | --- |
+| [![Light on tile and concrete](images/last-train/r13/start.png)](images/last-train/r13/start.png) | [![Moving shadow under Boombox](images/last-train/r13/boarding.png)](images/last-train/r13/boarding.png) |
+
+[![Inside the carriage with sealed windows, wood grain and a ribbed floor](images/last-train/r13/inside.png)](images/last-train/r13/inside.png)
+
+These Studio v2 stills show the material update. The original movie and earlier benchmark frames preserve the previous look.
+
 **R11 renderer benchmark**
 
 We use Last Train to check whether renderer changes affect the game. We compare 11 moments from play and six lighting views, then alternate successful trips and missed trains through 120 resets in Studio. Watch the shadow under Boombox, the countdown over the doors and the light inside the moving carriage.
