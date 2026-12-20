@@ -6,7 +6,21 @@
 
 ## Last Train
 
-The signals are red. The platform is empty except for Boombox, waiting under the last departure of the night.
+Boombox has eight seconds to catch the last train to Skyline. Run across both gold rings to call the train. When the doors slide open, the departure board starts counting down.
+
+[![Boombox lights the platform and catches the train to Skyline](images/last-train/play/last-train.gif)](videos/last-train.mp4?raw=true)
+
+[Download the full gameplay clip](videos/last-train.mp4?raw=true) · 15.6 seconds · 720p · 30 fps · silent
+
+In the playable build, use **A/D** or **←/→** to move. Return to the center ring and press **E** or **Enter** to board. **R** starts another run. We tested the sequence in Studio v2 and the standalone web and Windows players. This gallery contains the recording and stills only.
+
+| Train arriving | Eight seconds to board |
+| --- | --- |
+| [![The train pulls up behind Boombox](images/last-train/play/arrival.png)](images/last-train/play/arrival.png) | [![The board shows the boarding key and countdown](images/last-train/play/open.png)](images/last-train/play/open.png) |
+| **Aboard** | **Left on the platform** |
+| [![Boombox turns around inside the carriage](images/last-train/play/inside.png)](images/last-train/play/inside.png) | [![The train is gone and the board offers a retry](images/last-train/play/missed.png)](images/last-train/play/missed.png) |
+
+### Lighting studies
 
 [![Boombox beneath the amber Last Train sign, with a full moon above the city](images/last-train/midnight.png)](images/last-train/midnight.png)
 
