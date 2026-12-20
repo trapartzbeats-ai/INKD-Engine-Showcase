@@ -14,15 +14,19 @@ Boombox has eight seconds to catch the last train to Skyline. Run across both go
 
 The first ring brings in a drum beat. Board in time and a bell melody takes over. Stay on the platform and the rhythm falls away after three warning ticks. The lights follow the same 96 BPM pulse. The video pairs Studio gameplay with a mix built from that run’s music changes and sound cues.
 
-[![Boombox runs toward the door as the melody enters](images/last-train/play/boarding.png)](videos/last-train.mp4?raw=true)
+[![Boombox runs toward the door as the melody enters](images/last-train/r11/boarding.png)](videos/last-train.mp4?raw=true)
 
 In the playable build, use **A/D** or **←/→** to move. Return to the center ring and press **E** or **Enter** to board. **R** starts another run. We tested the sequence in Studio v2 and the standalone web and Windows players. The gallery includes the video, audio and stills. The playable builds stay local.
 
+**R11 renderer benchmark**
+
+We use Last Train to check whether renderer changes affect the game. We compare 11 moments from play and six lighting views, then alternate successful trips and missed trains through 120 resets in Studio. Watch the shadow under Boombox, the countdown over the doors and the light inside the moving carriage.
+
 | Train arriving | Eight seconds to board |
 | --- | --- |
-| [![The train pulls up behind Boombox](images/last-train/play/arrival.png)](images/last-train/play/arrival.png) | [![The board shows the boarding key and countdown](images/last-train/play/open.png)](images/last-train/play/open.png) |
-| **Aboard** | **Left on the platform** |
-| [![Boombox turns around inside the carriage](images/last-train/play/inside.png)](images/last-train/play/inside.png) | [![The train is gone and the board offers a retry](images/last-train/play/missed.png)](images/last-train/play/missed.png) |
+| [![The train pulls up behind Boombox](images/last-train/r11/arrival.png)](images/last-train/r11/arrival.png) | [![The board shows the boarding key and countdown](images/last-train/play/open.png)](images/last-train/play/open.png) |
+| **Departing for Skyline** | **Left on the platform** |
+| [![The train leaves for Skyline](images/last-train/r11/departure.png)](images/last-train/r11/departure.png) | [![The train is gone and the board offers a retry](images/last-train/r11/missed.png)](images/last-train/r11/missed.png) |
 
 ### Lighting studies
 
