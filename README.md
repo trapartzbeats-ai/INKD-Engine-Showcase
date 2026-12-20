@@ -18,6 +18,22 @@ The first ring brings in a drum beat. Board in time and a bell melody takes over
 
 In the playable build, use **A/D** or **←/→** to move. Return to the center ring and press **E** or **Enter** to board. **R** starts another run. We tested the sequence in Studio v2 and the standalone web and Windows players. The gallery includes the video, audio and stills. The playable builds stay local.
 
+### R15 · Wet Midnight
+
+[![Boombox’s yellow eyes, train doors and departure board reflected in the wet tiles](images/last-train/r15/open.png)](images/last-train/r15/open.png)
+
+Watch the floor under Boombox. His red case turns sideways as he runs, then faces the carriage when he boards. The same animated model drives the reflection. The platform picks up the arriving train and live sign, while the windows catch strips of light from the canopy.
+
+| Crossing the platform | Train arriving | Boarding |
+| --- | --- | --- |
+| [![Running reflection](images/last-train/r15/running.png)](images/last-train/r15/running.png) | [![Arrival](images/last-train/r15/arrival.png)](images/last-train/r15/arrival.png) | [![Boarding](images/last-train/r15/boarding.png)](images/last-train/r15/boarding.png) |
+
+[![The carriage shades both sides of the dry platform as light reaches through the open doors](images/last-train/r15/shadows.png)](images/last-train/r15/shadows.png)
+
+The carriage body and sliding doors now cast shorter shadows under the canopy. Compare the [same boarding moment on wet tiles](images/last-train/r15/wet-turn.png).
+
+Wet Midnight is optional. The original video above and the lighting study below use the dry platform. [See the wet station before arrival](images/last-train/r15/start.png) or [look back from inside the carriage](images/last-train/r15/inside.png).
+
 ### R14 · Advanced Lighting
 
 [![Warm carriage light reaches the platform as Boombox boards](images/last-train/r14/boarding.png)](images/last-train/r14/boarding.png)
