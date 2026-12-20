@@ -2,7 +2,20 @@
 
 **INKD** is a game engine and creative studio where people and AI agents can build a game together, play it, and check each other’s work in the same editor.
 
-[The Last Show](#the-last-show) · [Persistent Worlds](#persistent-worlds) · [Verified Generation](#verified-generation) · [Puzzle Intelligence](#puzzle-intelligence) · [Living Prefabs](#living-prefabs) · [What If Director](#what-if-director) · [Interactive Score](#interactive-score) · [Living Replay](#living-replay) · [Boombox and UMBRA](#games-made-with-the-engine) · [Studio v2](#studio-v2) · [Modeling](#3d-modeling-inside-the-engine) · [Playtesting](#navigation-mechanics-and-automatic-playtesting) · [Status](#status)
+[Last Train](#last-train) · [The Last Show](#the-last-show) · [Persistent Worlds](#persistent-worlds) · [Verified Generation](#verified-generation) · [Puzzle Intelligence](#puzzle-intelligence) · [Living Prefabs](#living-prefabs) · [What If Director](#what-if-director) · [Interactive Score](#interactive-score) · [Living Replay](#living-replay) · [Boombox and UMBRA](#games-made-with-the-engine) · [Studio v2](#studio-v2) · [Modeling](#3d-modeling-inside-the-engine) · [Playtesting](#navigation-mechanics-and-automatic-playtesting) · [Status](#status)
+
+## Last Train
+
+The signals are red. The platform is empty except for Boombox, waiting under the last departure of the night.
+
+[![Boombox beneath the amber Last Train sign, with a full moon above the city](images/last-train/midnight.png)](images/last-train/midnight.png)
+
+| Sunset | Silver |
+| --- | --- |
+| [![Low sunlight casts Boombox’s shadow across the platform tiles](images/last-train/sunset.png)](images/last-train/sunset.png) | [![The same view in black and white, with the handle and arms visible in the shadow](images/last-train/silver.png)](images/last-train/silver.png) |
+| Follow the long shadow from Boombox’s shoes to the yellow line. | Take the color away and the lit windows still separate the towers. |
+
+All three views use the same camera and station geometry. Open the [midnight close-up](images/last-train/midnight-detail.png) to see the light on the handle and speaker grilles, or [look inside Studio v2](images/last-train/studio.png) to see the set. These are stills from a lighting study captured in the engine.
 
 ## At a glance
 
