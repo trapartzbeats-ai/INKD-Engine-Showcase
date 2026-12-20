@@ -18,6 +18,20 @@ The first ring brings in a drum beat. Board in time and a bell melody takes over
 
 In the playable build, use **A/D** or **←/→** to move. Return to the center ring and press **E** or **Enter** to board. **R** starts another run. We tested the sequence in Studio v2 and the standalone web and Windows players. The gallery includes the video, audio and stills. The playable builds stay local.
 
+### R14 · Advanced Lighting
+
+[![Warm carriage light reaches the platform as Boombox boards](images/last-train/r14/boarding.png)](images/last-train/r14/boarding.png)
+
+The canopy casts cool pools of light across the tiles. As the doors slide apart, warm light reaches across the threshold. Follow the shadow under Boombox as he steps inside.
+
+| Waiting for the train | Doors open |
+| --- | --- |
+| [![Blue light across the waiting area](images/last-train/r14/start.png)](images/last-train/r14/start.png) | [![Amber light spilling onto the center tiles](images/last-train/r14/open.png)](images/last-train/r14/open.png) |
+
+[![Boombox in the lit carriage](images/last-train/r14/inside.png)](images/last-train/r14/inside.png)
+
+These Studio v2 gameplay frames show the lighting update. The movie above shows the earlier version.
+
 ### R13 · Material Intelligence
 
 [![The open train seen across the tiled platform](images/last-train/r13/open.png)](images/last-train/r13/open.png)
