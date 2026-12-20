@@ -28,6 +28,16 @@ We use Last Train to check whether renderer changes affect the game. We compare 
 | **Departing for Skyline** | **Left on the platform** |
 | [![The train leaves for Skyline](images/last-train/r11/departure.png)](images/last-train/r11/departure.png) | [![The train is gone and the board offers a retry](images/last-train/r11/missed.png)](images/last-train/r11/missed.png) |
 
+### R12 reflections
+
+The silver and gold spheres reflect the scene around them. Studio waits for the models to load, then captures all six directions at the same point in the water animation. The pond keeps moving during play. Refreshing the reflection picks up changes to the scene.
+
+| Atmosphere Lab | Last Train with a local reflection probe |
+| --- | --- |
+| [![The spheres reflect the room beside Boombox and the pond](images/last-train/r12/probe-studio.png)](images/last-train/r12/probe-studio.png) | [![Boombox boards the train under the station lights](images/last-train/r12/probe-boarding.png)](images/last-train/r12/probe-boarding.png) |
+
+The animated lab passed all 16 checks in three runs across Studio, web and Windows. The train on the right is a test copy. The playable game keeps its original lighting.
+
 ### Lighting studies
 
 [![Boombox beneath the amber Last Train sign, with a full moon above the city](images/last-train/midnight.png)](images/last-train/midnight.png)
