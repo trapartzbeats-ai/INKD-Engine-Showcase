@@ -18,6 +18,20 @@ The first ring brings in a drum beat. Board in time and a bell melody takes over
 
 In the playable build, use **A/D** or **←/→** to move. Return to the center ring and press **E** or **Enter** to board. **R** starts another run. We tested the sequence in Studio v2 and the standalone web and Windows players. The gallery includes the video, audio and stills. The playable builds stay local.
 
+### R16 · Rain Midnight
+
+[![Rain glints in the light from the carriage doors](images/last-train/r16/open.png)](images/last-train/r16/rain-midnight.mp4?raw=true)
+
+[Watch the 9-second gameplay clip · 720p · silent](images/last-train/r16/rain-midnight.mp4?raw=true)
+
+The skyline fades into mist behind the tracks. As the train arrives, it hides the fog behind it and pushes into the steam along the platform. Watch the rain brighten in the doorway as Boombox boards.
+
+| Before arrival | Approaching through mist | All aboard |
+| --- | --- | --- |
+| [![Waiting at the station](images/last-train/r16/start.png)](images/last-train/r16/start.png) | [![Approach](images/last-train/r16/arrival.png)](images/last-train/r16/arrival.png) | [![Boarding](images/last-train/r16/turn.png)](images/last-train/r16/turn.png) |
+
+Compare [Wet Midnight](images/last-train/r16/wet-control.png) with [Rain Midnight](images/last-train/r16/open.png) from the same camera. Both use the same animated reflection and shorter carriage shadows. [Running](images/last-train/r16/running.png) · [At the door](images/last-train/r16/boarding.png) · [Inside](images/last-train/r16/inside.png)
+
 ### R15 · Wet Midnight
 
 [![Boombox’s yellow eyes, train doors and departure board reflected in the wet tiles](images/last-train/r15/open.png)](images/last-train/r15/open.png)
