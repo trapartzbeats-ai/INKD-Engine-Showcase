@@ -18,6 +18,22 @@ The first ring brings in a drum beat. Board in time and a bell melody takes over
 
 In the playable build, use **A/D** or **←/→** to move. Return to the center ring and press **E** or **Enter** to board. **R** starts another run. We tested the sequence in Studio v2 and the standalone web and Windows players. The gallery includes the video, audio and stills. The playable builds stay local.
 
+### R17 · Cinematic Midnight
+
+[![Boombox turns toward the open train under the glowing departure board](images/last-train/r17/boarding.png)](images/last-train/r17/cinematic-midnight.mp4?raw=true)
+
+[Watch the train leave](images/last-train/r17/cinematic-midnight.mp4?raw=true) · 12 seconds · silent · 720p
+
+Watch the skyline behind Boombox as the camera moves in. The focus follows him through the doors, the light adjusts to the carriage and the outer edges of the picture soften with the departing train. The board stays clear above the motion.
+
+| [Rain Midnight](images/last-train/r17/rain-control.png) | [Cinematic Midnight](images/last-train/r17/start.png) |
+| --- | --- |
+| ![Rain on the platform](images/last-train/r17/rain-control.png) | ![The same view with tracked focus and exposure](images/last-train/r17/start.png) |
+
+[Arrival](images/last-train/r17/arrival.png) · [Open doors](images/last-train/r17/open.png) · [Inside](images/last-train/r17/inside.png) · [Doors closed](images/last-train/r17/closed.png) · [Departure](images/last-train/r17/departure.png) · [Pull-away](images/last-train/r17/pull-away.png)
+
+Cinematic Midnight is optional. Studio held 16.7 ms median frame time on the T600. Web p95 rose from 33.6 to 50.1 ms on Intel UHD, and extended player tests exposed audio restarts during stalls. Performance qualification remains open.
+
 ### R16 · Rain Midnight
 
 [![Rain glints in the light from the carriage doors](images/last-train/r16/open.png)](images/last-train/r16/rain-midnight.mp4?raw=true)
