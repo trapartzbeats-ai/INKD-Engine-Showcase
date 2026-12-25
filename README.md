@@ -2,7 +2,7 @@
 
 **INKD** is a game engine and creative studio where people and AI agents can build a game together, play it, and check each other’s work in the same editor.
 
-[Cinder Relay](#cinder-relay) · [Last Train](#last-train) · [The Last Show](#the-last-show) · [Persistent Worlds](#persistent-worlds) · [Verified Generation](#verified-generation) · [Puzzle Intelligence](#puzzle-intelligence) · [Living Prefabs](#living-prefabs) · [What If Director](#what-if-director) · [Interactive Score](#interactive-score) · [Living Replay](#living-replay) · [Boombox and UMBRA](#games-made-with-the-engine) · [Studio v2](#studio-v2) · [Modeling](#3d-modeling-inside-the-engine) · [Playtesting](#navigation-mechanics-and-automatic-playtesting) · [Status](#status)
+[Cinder Relay](#cinder-relay) · [INKD Atlas](#inkd-atlas) · [Last Train](#last-train) · [The Last Show](#the-last-show) · [Persistent Worlds](#persistent-worlds) · [Verified Generation](#verified-generation) · [Puzzle Intelligence](#puzzle-intelligence) · [Living Prefabs](#living-prefabs) · [What If Director](#what-if-director) · [Interactive Score](#interactive-score) · [Living Replay](#living-replay) · [Boombox and UMBRA](#games-made-with-the-engine) · [Studio v2](#studio-v2) · [Modeling](#3d-modeling-inside-the-engine) · [Playtesting](#navigation-mechanics-and-automatic-playtesting) · [Status](#status)
 
 ## Cinder Relay
 
@@ -45,6 +45,63 @@ The same main road, nine times:
 [![The main street of each of the nine districts from the game camera](images/cinder-relay/nine-streets.jpg)](images/cinder-relay/nine-streets.jpg)
 
 A scripted test player with extra armor has finished all nine districts. Playing it by hand, sound and difficulty are still to be checked. The missions of Kiln Nine are rebuilt as events with their own machines. The other eight districts come next. The playable build stays local.
+
+## INKD Atlas
+
+Atlas is where the city of [Cinder Relay](#cinder-relay) was planned. You draw a world on a map, walk through it, plan its missions and scenes, and find out what doesn't work before you build it.
+
+[![Relay City on the map: nine districts around the dark square of Black Start](images/atlas/city.jpg)](images/atlas/city.jpg)
+
+This is Relay City on the map. You start with the whole city and go down to a single street, one level at a time: rooftops, upper city, street and underground. Some places are left out of these pictures so the game keeps its secrets.
+
+### From the map to the game
+
+The plan and the 3D view sit side by side. The streets, buildings, bridges, stairs and lifts in the game come from this map.
+
+| On the map | In the game |
+| --- | --- |
+| [![Tide Lock on the plan and in 3D, with its canals and the main route](images/atlas/tide-lock-plan.jpg)](images/atlas/tide-lock-plan.jpg) | [![Tide Lock in the game, with a canal between the roofs](images/cinder-relay/tide-lock.jpg)](images/cinder-relay/tide-lock.jpg) |
+| [![Red Orbit on the plan and in 3D, with its round launch pad](images/atlas/red-orbit-plan.jpg)](images/atlas/red-orbit-plan.jpg) | [![Red Orbit in the game, with the rocket on its pad](images/cinder-relay/red-orbit.jpg)](images/cinder-relay/red-orbit.jpg) |
+
+### Plan a scene
+
+[![A scene plays in Atlas: the plan with every camera on the left, the view through the camera on the right, the shots and lines below](images/atlas/scene.gif)](videos/atlas-scene.mp4?raw=true)
+
+[Watch the scene](videos/atlas-scene.mp4?raw=true) · 16 seconds · silent · 720p · 24 fps
+
+Every camera has its place on the plan. You look through it on the right, and the shots, lines, sounds and music run along the bottom.
+
+[![The Runner stands at the shift board with a round handle on every joint](images/atlas/posing.jpg)](images/atlas/posing.jpg)
+
+Pull a hand, a foot or the hips to pose somebody, or start from a ready pose. Knees and elbows stop where they should.
+
+### Plan a mission
+
+[![The mission Break the slag: a cooling blower, two valves, a tank and three enemies on the plan and in 3D](images/atlas/mission.jpg)](images/atlas/mission.jpg)
+
+A mission is a machine with a problem. The map shows what each part does, and which enemy guards it, repairs it or breaks it.
+
+| While the Warden rules | After people come back |
+| --- | --- |
+| [![Kiln Nine while its Warden rules](images/atlas/occupied.jpg)](images/atlas/occupied.jpg) | [![Kiln Nine after people have come back](images/atlas/restored.jpg)](images/atlas/restored.jpg) |
+
+Every district is planned for both. Most enemies leave, and people, shops and rides return.
+
+### Find what's broken
+
+[![An office tower with three red warnings: the pass is missing, so the files and the helipad stay locked away](images/atlas/checks.jpg)](images/atlas/checks.jpg)
+
+Atlas walks the map for you. Here the pass was deleted on purpose, so it says which room stays locked and where the route stops.
+
+### Start with something else
+
+| An open-world city | A racing circuit |
+| --- | --- |
+| [![A small open-world city with three districts, flat and in 3D](images/atlas/open-world.jpg)](images/atlas/open-world.jpg) | [![A racing circuit from above and in 3D](images/atlas/racing.jpg)](images/atlas/racing.jpg) |
+
+There are ready-made starts for arenas, dungeons, platformers, buildings, battlefields and more.
+
+Atlas plans and checks. How a level feels still has to be played in the game. Atlas is a private tool and there is no download.
 
 ## Last Train
 
@@ -738,6 +795,8 @@ These were driven with simulated controller readings and touch events; a real co
 The engine records its own gameplay, frame by frame, so a video looks the same however fast the computer is. That is how the clips above were made.
 
 ## Status
+
+**24 December 2026 · INKD Atlas** — [The planning tool](#inkd-atlas) behind Cinder Relay is shown here for the first time: maps, scenes, posing, missions and checks.
 
 **24 December 2026 · Cinder Relay** — [The whole city](#cinder-relay) is in the game: nine districts, each with its own buildings, ground and light. A scripted test player with extra armor went from the start of every district to the door of its boss, and 544 checks of streets, stairs, lifts, bridges and walls passed. Playing it by hand is the next step.
 
