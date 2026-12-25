@@ -2,7 +2,49 @@
 
 **INKD** is a game engine and creative studio where people and AI agents can build a game together, play it, and check each other’s work in the same editor.
 
-[Last Train](#last-train) · [The Last Show](#the-last-show) · [Persistent Worlds](#persistent-worlds) · [Verified Generation](#verified-generation) · [Puzzle Intelligence](#puzzle-intelligence) · [Living Prefabs](#living-prefabs) · [What If Director](#what-if-director) · [Interactive Score](#interactive-score) · [Living Replay](#living-replay) · [Boombox and UMBRA](#games-made-with-the-engine) · [Studio v2](#studio-v2) · [Modeling](#3d-modeling-inside-the-engine) · [Playtesting](#navigation-mechanics-and-automatic-playtesting) · [Status](#status)
+[Cinder Relay](#cinder-relay) · [Last Train](#last-train) · [The Last Show](#the-last-show) · [Persistent Worlds](#persistent-worlds) · [Verified Generation](#verified-generation) · [Puzzle Intelligence](#puzzle-intelligence) · [Living Prefabs](#living-prefabs) · [What If Director](#what-if-director) · [Interactive Score](#interactive-score) · [Living Replay](#living-replay) · [Boombox and UMBRA](#games-made-with-the-engine) · [Studio v2](#studio-v2) · [Modeling](#3d-modeling-inside-the-engine) · [Playtesting](#navigation-mechanics-and-automatic-playtesting) · [Status](#status)
+
+## Cinder Relay
+
+One city, nine districts, eight Wardens and a Regent. Cut through the crews in the streets, climb from the lower roads to the rooftops and take the city back.
+
+[![A slow flight over each of the nine districts, with a street fight in every one](images/cinder-relay/relay-city.gif)](videos/cinder-relay-city.mp4?raw=true)
+
+[Watch the city](videos/cinder-relay-city.mp4?raw=true) · 31 seconds · silent · 720p · 30 fps
+
+The whole city is in the game now. Every district has its own streets, roofs, tunnels, bridges and lifts, and its own color.
+
+| Kiln Nine | Tide Lock | Relay Spire |
+| --- | --- | --- |
+| [![Four tall chimneys over the brick workshops of Kiln Nine](images/cinder-relay/kiln-nine.jpg)](images/cinder-relay/kiln-nine.jpg) | [![A canal runs between the roofs of Tide Lock](images/cinder-relay/tide-lock.jpg)](images/cinder-relay/tide-lock.jpg) | [![A long bridge joins two lit towers in Relay Spire](images/cinder-relay/relay-spire.jpg)](images/cinder-relay/relay-spire.jpg) |
+
+| Ash Express | Frost Line | Ghost Mill |
+| --- | --- | --- |
+| [![Red carriage roofs in the rail yards of Ash Express](images/cinder-relay/ash-express.jpg)](images/cinder-relay/ash-express.jpg) | [![Snow on every roof and road of Frost Line](images/cinder-relay/frost-line.jpg)](images/cinder-relay/frost-line.jpg) | [![Long mill roofs with rows of skylights in Ghost Mill](images/cinder-relay/ghost-mill.jpg)](images/cinder-relay/ghost-mill.jpg) |
+
+| Red Orbit | Gold Vault | Black Start |
+| --- | --- | --- |
+| [![A rocket on its round launch pad in Red Orbit](images/cinder-relay/red-orbit.jpg)](images/cinder-relay/red-orbit.jpg) | [![Golden roofs and green courtyards in Gold Vault](images/cinder-relay/gold-vault.jpg)](images/cinder-relay/gold-vault.jpg) | [![The fortress of Black Start behind its wall of red banners](images/cinder-relay/black-start.jpg)](images/cinder-relay/black-start.jpg) |
+
+### On the street
+
+[![The Runner on Counting Street in Gold Vault, with a workshop, a tram and the radar in view](images/cinder-relay/on-the-street.jpg)](images/cinder-relay/on-the-street.jpg)
+
+The Runner carries a blade and a cannon. The bar at the top names the next job, the arrows on the ground show the way and the radar shows who is near.
+
+| Two at once in Relay Spire | Inside the fortress |
+| --- | --- |
+| [![The blade leaves a blue arc between two enemies in Relay Spire](images/cinder-relay/fight-relay-spire.jpg)](images/cinder-relay/fight-relay-spire.jpg) | [![The Runner strikes in the middle of a crew in Black Start](images/cinder-relay/fight-black-start.jpg)](images/cinder-relay/fight-black-start.jpg) |
+
+| Frost Line | Red Orbit |
+| --- | --- |
+| [![A fight on a wooden walkway between snowbanks](images/cinder-relay/fight-frost-line.jpg)](images/cinder-relay/fight-frost-line.jpg) | [![A fight beside the red and white posts of Red Orbit](images/cinder-relay/fight-red-orbit.jpg)](images/cinder-relay/fight-red-orbit.jpg) |
+
+The same main road, nine times:
+
+[![The main street of each of the nine districts from the game camera](images/cinder-relay/nine-streets.jpg)](images/cinder-relay/nine-streets.jpg)
+
+A scripted test player with extra armor has finished all nine districts. Playing it by hand, sound and difficulty are still to be checked. The missions of Kiln Nine are rebuilt as events with their own machines. The other eight districts come next. The playable build stays local.
 
 ## Last Train
 
@@ -696,6 +738,8 @@ These were driven with simulated controller readings and touch events; a real co
 The engine records its own gameplay, frame by frame, so a video looks the same however fast the computer is. That is how the clips above were made.
 
 ## Status
+
+**24 December 2026 · Cinder Relay** — [The whole city](#cinder-relay) is in the game: nine districts, each with its own buildings, ground and light. A scripted test player with extra armor went from the start of every district to the door of its boss, and 544 checks of streets, stairs, lifts, bridges and walls passed. Playing it by hand is the next step.
 
 **17 December 2026 · Phase 15** — [The Last Show](#the-last-show) ties a generated puzzle, a rescue elevator, a changing river and a live score into one game. Two rehearsals let designers compare the musical routes in Studio. Clean-machine and hands-on release checks remain open.
 
